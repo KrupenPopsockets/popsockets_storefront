@@ -1,0 +1,10 @@
+{
+  "valid": [
+    {
+      "email": "kpatel@popsockets.com",
+      "password": "Test@123",
+      "firstName": "Krupen",
+      "lastName": "Patel"
+    }
+  ]
+}

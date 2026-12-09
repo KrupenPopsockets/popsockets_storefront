@@ -5,23 +5,6 @@ node_modules/
 /playwright/.cache/
 /dist/
 coverage/
-.DS_Store
-JS.zip
-
-# Environment files hold credentials - only the example is committed
-environments/**/.env.*
-!environments/**/.env.example
-
-# Gmail API credentials / tokens
-data/common/email/
-# Orders placed by API checkout runs, read later by the order-sync spec
-.order-ledger/
-
-# Test account credentials - copy data/popsockets/user.data.example.json to
-# data/<project>/<env>/user.data.json locally (CI writes it from secrets)
-data/**/user.data.json
-# Other projects' archives
-*.zip
 
 # Local tooling - kept on disk, not in the repository
 .agents/
