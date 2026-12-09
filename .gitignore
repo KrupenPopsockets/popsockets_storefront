@@ -22,3 +22,10 @@ data/common/email/
 data/**/user.data.json
 # Other projects' archives
 *.zip
+
+# Local tooling - kept on disk, not in the repository
+.agents/
+.claude/
+.github/
+.playwright-mcp/
+.vscode/
