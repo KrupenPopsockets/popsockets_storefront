@@ -1,0 +1,1391 @@
+- generic [active] [ref=e1]:
+  - button "Use Website In a Screen-Reader Mode" [ref=e3]
+  - link "Accessibility Screen-Reader Guide, Feedback, and Issue Reporting | New window" [ref=e4] [cursor=pointer]:
+    - /url: https://accessibe.com/blog/knowledgebase/screen-reader-guide
+  - generic:
+    - generic:
+      - region "Skip Links":
+        - generic:
+          - link "Skip to Content":
+            - /url: "#acsbContent"
+            - text: Skip to Content
+            - generic [aria-hidden]:
+              - generic: ↵
+              - text: ENTER
+  - dialog [aria-hidden] [ref=e5]:
+    - generic [ref=e6]: Simplify Text
+    - button [ref=e9] [cursor=pointer]
+  - text: 
+  - generic [ref=e13]:
+    - banner [ref=e14]:
+      - link "Skip to main content" [ref=e15] [cursor=pointer]:
+        - /url: "#maincontent"
+      - link "Skip to footer content" [ref=e16] [cursor=pointer]:
+        - /url: "#footercontent"
+      - generic [ref=e20]:
+        - generic [ref=e21]:
+          - region "Carousel" [ref=e30]:
+            - generic [ref=e33]:
+              - generic [ref=e35]:
+                - text: ❗ 5 new Low-Pro Grip colors 👀 View
+                - link [aria-hidden] [ref=e36] [cursor=pointer]:
+                  - /url: /en-us/p/new-and-featured/new-and-featured/tortoise-—-magsafe-low-pro-grip-and-stand/810327.html
+                  - text: here
+              - generic [ref=e38]:
+                - text: 🚨 iPhone 18 is here 📱 Shop
+                - link [aria-hidden] [ref=e1768] [cursor=pointer]:
+                  - /url: /en-us/cases/shop-by-device/iphone
+                  - text: new cases
+              - generic [ref=e41]:
+                - text: 🍂
+                - link [aria-hidden] [ref=e42] [cursor=pointer]:
+                  - /url: /en-us/new-and-featured/sweater-season-sale
+                  - text: Sweater Season Sale
+                - text: is on 🚨 Up to 60% off
+              - generic [ref=e43]: 😊 Free Mystery Adhesive PopGrip with any purchase
+              - generic [ref=e46]:
+                - text: ❗ 5 new Low-Pro Grip colors 👀 View
+                - link [aria-hidden] [ref=e47] [cursor=pointer]:
+                  - /url: /en-us/p/new-and-featured/new-and-featured/tortoise-—-magsafe-low-pro-grip-and-stand/810327.html
+                  - text: here
+          - button "India" [ref=e48] [cursor=pointer]
+        - text: 
+      - region "Carousel" [ref=e63]:
+        - button "🚨 Meet the Low-Pro Line-Up ▼" [ref=e69] [cursor=pointer]:
+          - text: 🚨 Meet the Low-Pro Line-Up
+          - generic [ref=e70]: ▼
+      - generic [ref=e71]:
+        - generic [ref=e72]:
+          - generic [ref=e73]:
+            - generic [ref=e74]:  
+            - link "PopSockets Home" [ref=e77] [cursor=pointer]:
+              - /url: /en-us/home
+              - img "PopSockets Logo" [ref=e79]
+            - generic [ref=e81]:
+              - search [ref=e84]:
+                - text: 
+                - button "Submit search keywords" [ref=e85] [cursor=pointer]
+                - text: 
+              - button [ref=e88] [cursor=pointer]:
+                - img "Sign In" [ref=e89]
+              - button "Cart 0 Items" [ref=e92] [cursor=pointer]:
+                - img "View Cart" [ref=e93]
+          - text:  
+        - generic [ref=e96]:
+          - text: 
+          - navigation "main menu" [ref=e97]:
+            - navigation [ref=e98]:
+              - navigation "Header Menu" [ref=e99]:
+                - menu [ref=e100]:
+                  - text:  
+                  - menuitem "New & Featured" [ref=e103] [cursor=pointer]
+                  - text:  
+                  - menuitem "Custom" [ref=e105] [cursor=pointer]
+                  - generic [ref=e106]:
+                    - menuitem "Grips" [ref=e107] [cursor=pointer]
+                    - text: 
+                  - generic [ref=e108]:
+                    - menuitem "Cases" [ref=e109] [cursor=pointer]
+                    - text: 
+                  - generic [ref=e110]:
+                    - menuitem "Wallets" [ref=e111] [cursor=pointer]
+                    - text: 
+                  - menuitem "Power" [ref=e113] [cursor=pointer]
+                  - generic [ref=e114]:
+                    - menuitem "Collabs" [ref=e115] [cursor=pointer]
+                    - text: 
+                  - generic [ref=e116]:
+                    - menuitem "Accessories" [ref=e117] [cursor=pointer]
+                    - text: 
+                  - menu [ref=e1770]:
+                    - generic [ref=e1772]:
+                      - link [ref=e1773] [cursor=pointer]:
+                        - /url: /en-us/accessories
+                        - text: Shop All
+                      - generic [ref=e1775]:
+                        - menuitem [ref=e1777] [cursor=pointer]: Adapter Rings
+                        - menuitem [ref=e1779] [cursor=pointer]: Bases
+                        - menuitem [ref=e1781] [cursor=pointer]: Mounts
+                        - menuitem [ref=e1783] [cursor=pointer]: Play
+                        - menuitem [ref=e1785] [cursor=pointer]: Straps & Wristlets
+                    - generic [ref=e1789]:
+                      - link [ref=e1791] [cursor=pointer]:
+                        - /url: https://www.popsockets.com/en-us/accessories/straps-and-wristlets
+                        - paragraph [ref=e1793]: Straps & Wristlets
+                      - link [ref=e1795] [cursor=pointer]:
+                        - /url: https://www.popsockets.com/en-us/accessories/mounts
+                        - paragraph [ref=e1797]: Mounts
+                  - menuitem "🍂 Sweater Season Sale" [ref=e119] [cursor=pointer]
+                  - text: 
+    - main [ref=e120]:
+      - generic [ref=e121]:
+        - generic [ref=e122]:
+          - region "Carousel" [ref=e131]:
+            - generic [ref=e133]:
+              - generic [ref=e146]:
+                - generic [ref=e148]:
+                  - img "Prime Day" [ref=e151]
+                  - link "Prime Day" [ref=e152] [cursor=pointer]:
+                    - /url: https://www.popsockets.com/en-us/new-and-featured/sweater-season-sale
+                  - link "Prime Day" [ref=e153] [cursor=pointer]:
+                    - /url: https://www.popsockets.com/en-us/new-and-featured/sweater-season-sale
+                - generic [ref=e154]:
+                  - heading [level=1] [ref=e155]:
+                    - paragraph [ref=e156]: Up To 60% Off Is Here
+                  - heading [level=2] [ref=e157]:
+                    - paragraph [ref=e158]: Shop the Sweater Season Sale with up to 60% off plus a free Mystery Adhesive PopGrip
+                  - link "Shop Collection about the Shop the Sweater Season Sale with up to 60% off plus a free Mystery Adhesive PopGrip" [ref=e161] [cursor=pointer]:
+                    - /url: https://www.popsockets.com/en-us/new-and-featured/sweater-season-sale
+                    - text: Shop Sweater Season Sale
+              - generic [ref=e174]:
+                - generic [ref=e176]:
+                  - img "New Neutral" [ref=e179]
+                  - link "New Neutral" [ref=e180] [cursor=pointer]:
+                    - /url: https://www.popsockets.com/en-us/new-and-featured/new-neutrals
+                  - link "New Neutral" [ref=e181] [cursor=pointer]:
+                    - /url: https://www.popsockets.com/en-us/new-and-featured/new-neutrals
+                - generic [ref=e182]:
+                  - heading [level=1] [ref=e183]:
+                    - paragraph [ref=e184]: New Neutrals Is Back
+                  - heading [level=2] [ref=e185]:
+                    - paragraph [ref=e186]: Gold accents meet berry and blush tones, plus a grip that spins
+                  - link "Shop Collection about the Gold accents meet berry and blush tones, plus a grip that spins" [ref=e189] [cursor=pointer]:
+                    - /url: https://www.popsockets.com/en-us/new-and-featured/new-neutrals
+                    - text: Shop New Neutrals
+              - generic [ref=e202]:
+                - generic [ref=e204]:
+                  - img "Summer Sale" [ref=e207]
+                  - link "Summer Sale" [ref=e208] [cursor=pointer]:
+                    - /url: https://www.popsockets.com/en-us/new-and-featured/low-pro
+                  - link "Summer Sale" [ref=e209] [cursor=pointer]:
+                    - /url: https://www.popsockets.com/en-us/new-and-featured/low-pro
+                    - text: Summer Sale
+                    - generic [ref=e211]:
+                      - application
+                      - text:             
+                  - text:             
+                - generic [ref=e212]:
+                  - heading [level=1] [ref=e213]:
+                    - paragraph [ref=e214]: Fresh Colors for Low-Pro Grip
+                  - heading [level=2] [ref=e215]:
+                    - paragraph [ref=e216]: Same ultra-thin design, now with more color to choose from
+                  - link "Shop Collection about the Same ultra-thin design, now with more color to choose from" [ref=e219] [cursor=pointer]:
+                    - /url: https://www.popsockets.com/en-us/new-and-featured/low-pro
+                    - text: Shop Low-Pro
+              - generic [ref=e232]:
+                - generic [ref=e234]:
+                  - img "Miffy" [ref=e237]
+                  - link "Miffy" [ref=e238] [cursor=pointer]:
+                    - /url: https://www.popsockets.com/en-us/new-and-featured/miffy
+                  - link "Miffy" [ref=e239] [cursor=pointer]:
+                    - /url: https://www.popsockets.com/en-us/new-and-featured/miffy
+                - generic [ref=e240]:
+                  - heading [level=1] [ref=e241]:
+                    - paragraph [ref=e242]: Carry Miffy With You
+                  - heading [level=2] [ref=e243]:
+                    - paragraph [ref=e244]: Soft pastels, delicate florals, and whimsical Miffy scenes for your MagSafe grips and cases
+                  - link "Shop Collection about the Soft pastels, delicate florals, and whimsical Miffy scenes for your MagSafe grips and cases" [ref=e247] [cursor=pointer]:
+                    - /url: https://www.popsockets.com/en-us/new-and-featured/miffy
+                    - text: Shop Miffy
+              - generic [ref=e260]:
+                - generic [ref=e262]:
+                  - img "Prime Day" [ref=e265]
+                  - link "Prime Day" [ref=e266] [cursor=pointer]:
+                    - /url: https://www.popsockets.com/en-us/new-and-featured/sweater-season-sale
+                  - link "Prime Day" [ref=e267] [cursor=pointer]:
+                    - /url: https://www.popsockets.com/en-us/new-and-featured/sweater-season-sale
+                - generic [ref=e268]:
+                  - heading [level=1] [ref=e269]:
+                    - paragraph [ref=e270]: Up To 60% Off Is Here
+                  - heading [level=2] [ref=e271]:
+                    - paragraph [ref=e272]: Shop the Sweater Season Sale with up to 60% off plus a free Mystery Adhesive PopGrip
+                  - link "Shop Collection about the Shop the Sweater Season Sale with up to 60% off plus a free Mystery Adhesive PopGrip" [ref=e275] [cursor=pointer]:
+                    - /url: https://www.popsockets.com/en-us/new-and-featured/sweater-season-sale
+                    - text: Shop Sweater Season Sale
+              - generic [ref=e288]:
+                - generic [ref=e290]:
+                  - img "New Neutral" [ref=e293]
+                  - link "New Neutral" [ref=e294] [cursor=pointer]:
+                    - /url: https://www.popsockets.com/en-us/new-and-featured/new-neutrals
+                  - link "New Neutral" [ref=e295] [cursor=pointer]:
+                    - /url: https://www.popsockets.com/en-us/new-and-featured/new-neutrals
+                - generic [ref=e296]:
+                  - heading [level=1] [ref=e297]:
+                    - paragraph [ref=e298]: New Neutrals Is Back
+                  - heading [level=2] [ref=e299]:
+                    - paragraph [ref=e300]: Gold accents meet berry and blush tones, plus a grip that spins
+                  - link "Shop Collection about the Gold accents meet berry and blush tones, plus a grip that spins" [ref=e303] [cursor=pointer]:
+                    - /url: https://www.popsockets.com/en-us/new-and-featured/new-neutrals
+                    - text: Shop New Neutrals
+            - generic [ref=e304]:
+              - generic [ref=e305] [cursor=pointer]
+              - generic [ref=e306] [cursor=pointer]
+              - generic [ref=e307] [cursor=pointer]
+              - generic [ref=e308] [cursor=pointer]
+          - generic [ref=e318]:
+            - heading "Browse PopSockets" [level=2] [ref=e319]
+            - tablist [ref=e321]:
+              - tab "Shop by Collection" [selected] [ref=e322] [cursor=pointer]
+              - tab "Shop by Category" [ref=e323] [cursor=pointer]
+            - generic [ref=e324]:
+              - tabpanel "Shop by Collection" [ref=e325]:
+                - region "Shop cards carousel" [ref=e329]:
+                  - generic [ref=e331]:
+                    - group "32 / 36" [ref=e332]:
+                      - link "Crescent City" [ref=e333] [cursor=pointer]:
+                        - /url: /en-us/new-and-featured/crescent-city
+                        - img "Crescent City" [ref=e336]
+                        - generic:
+                          - generic [aria-hidden]: Crescent City
+                    - group "33 / 36" [ref=e337]:
+                      - link "Viva" [ref=e338] [cursor=pointer]:
+                        - /url: /en-us/new-and-featured/viva
+                        - img "Viva" [ref=e341]
+                        - generic:
+                          - generic [aria-hidden]: Viva
+                    - group "34 / 36" [ref=e342]:
+                      - link "One Piece" [ref=e343] [cursor=pointer]:
+                        - /url: /en-us/new-and-featured/one-piece
+                        - img "One Piece" [ref=e346]
+                        - generic:
+                          - generic [aria-hidden]: One Piece
+                    - group "35 / 36" [ref=e347]:
+                      - link "Something Sweet" [ref=e348] [cursor=pointer]:
+                        - /url: /en-us/new-and-featured/something-sweet
+                        - img "Something Sweet" [ref=e351]
+                        - generic:
+                          - generic [aria-hidden]: Something Sweet
+                    - group "36 / 36" [ref=e352]:
+                      - link "Bookish Vol. 3" [ref=e353] [cursor=pointer]:
+                        - /url: /en-us/new-and-featured/bookish-vol.-3
+                        - img "Bookish Vol. 3" [ref=e356]
+                        - generic:
+                          - generic [aria-hidden]: Bookish Vol. 3
+                    - group "1 / 36" [ref=e357]:
+                      - link "New Neutrals" [ref=e358] [cursor=pointer]:
+                        - /url: /en-us/new-and-featured/new-neutrals
+                        - img "New Neutrals" [ref=e361]
+                        - generic [ref=e362]: New
+                        - generic:
+                          - generic [aria-hidden]: New Neutrals
+                    - group "2 / 36" [ref=e364]:
+                      - link "Low-Pro" [ref=e365] [cursor=pointer]:
+                        - /url: /en-us/new-and-featured/low-pro
+                        - img "Low-Pro" [ref=e368]
+                        - generic:
+                          - generic [aria-hidden]: Low-Pro
+                    - group "3 / 36" [ref=e369]:
+                      - link "Miffy" [ref=e370] [cursor=pointer]:
+                        - /url: /en-us/new-and-featured/miffy
+                        - img "Miffy" [ref=e373]
+                        - generic:
+                          - generic [aria-hidden]: Miffy
+                    - group "4 / 36" [ref=e374]:
+                      - link "Bookish Vol. 4" [ref=e375] [cursor=pointer]:
+                        - /url: /en-us/new-and-featured/bookish-vol.-4
+                        - img "Bookish Vol. 4" [ref=e378]
+                        - generic:
+                          - generic [aria-hidden]: Bookish Vol. 4
+                    - group "5 / 36" [ref=e379]:
+                      - link "Hello Kitty® and Friends Halloween" [ref=e380] [cursor=pointer]:
+                        - /url: /en-us/new-and-featured/hello-kitty%C2%AE-and-friends-halloween
+                        - img "Hello Kitty® and Friends Halloween" [ref=e383]
+                        - generic:
+                          - generic [aria-hidden]: Hello Kitty® and Friends Halloween
+                    - group "6 / 36" [ref=e384]:
+                      - link "iPhone 18 Cases" [ref=e385] [cursor=pointer]:
+                        - /url: /en-us/new-and-featured/iphone-18-cases
+                        - img "iPhone 18 Cases" [ref=e388]
+                        - generic:
+                          - generic [aria-hidden]: iPhone 18 Cases
+                    - group "7 / 36" [ref=e389]:
+                      - link "Small Joy Society" [ref=e390] [cursor=pointer]:
+                        - /url: /en-us/new-and-featured/small-joy-society
+                        - img "Small Joy Society" [ref=e393]
+                        - generic:
+                          - generic [aria-hidden]: Small Joy Society
+                    - group "8 / 36" [ref=e394]:
+                      - link "Pokémon Pikachu" [ref=e395] [cursor=pointer]:
+                        - /url: /en-us/new-and-featured/pok%C3%A9mon-pikachu
+                        - img "Pokémon Pikachu" [ref=e398]
+                        - generic:
+                          - generic [aria-hidden]: Pokémon Pikachu
+                    - group "9 / 36" [ref=e399]:
+                      - link "Sew Cute" [ref=e400] [cursor=pointer]:
+                        - /url: /en-us/new-and-featured/sew-cute
+                        - img "Sew Cute" [ref=e403]
+                        - generic:
+                          - generic [aria-hidden]: Sew Cute
+                    - group "10 / 36" [ref=e404]:
+                      - link "Hot Ghoul Summer" [ref=e405] [cursor=pointer]:
+                        - /url: /en-us/new-and-featured/hot-ghoul-summer
+                        - img "Hot Ghoul Summer" [ref=e408]
+                        - generic:
+                          - generic [aria-hidden]: Hot Ghoul Summer
+                    - group "11 / 36" [ref=e409]:
+                      - link "Rudimentary" [ref=e410] [cursor=pointer]:
+                        - /url: /en-us/new-and-featured/rudimentary
+                        - img "Rudimentary" [ref=e413]
+                        - generic:
+                          - generic [aria-hidden]: Rudimentary
+                    - group "12 / 36" [ref=e414]:
+                      - link "Hello Kitty® and Friends" [ref=e415] [cursor=pointer]:
+                        - /url: /en-us/new-and-featured/hello-kitty%C2%AE-and-friends
+                        - img "Hello Kitty® and Friends" [ref=e418]
+                        - generic:
+                          - generic [aria-hidden]: Hello Kitty® and Friends
+                    - group "13 / 36" [ref=e419]:
+                      - link "Second Morning" [ref=e420] [cursor=pointer]:
+                        - /url: /en-us/new-and-featured/second-morning
+                        - img "Second Morning" [ref=e423]
+                        - generic:
+                          - generic [aria-hidden]: Second Morning
+                    - group "14 / 36" [ref=e424]:
+                      - link "Sea Spell" [ref=e425] [cursor=pointer]:
+                        - /url: /en-us/new-and-featured/sea-spell
+                        - img "Sea Spell" [ref=e428]
+                        - generic:
+                          - generic [aria-hidden]: Sea Spell
+                    - group "15 / 36" [ref=e429]:
+                      - link "Sugar Rush" [ref=e430] [cursor=pointer]:
+                        - /url: /en-us/new-and-featured/sugar-rush
+                        - img "Sugar Rush" [ref=e433]
+                        - generic:
+                          - generic [aria-hidden]: Sugar Rush
+                    - group "16 / 36" [ref=e434]:
+                      - link "Kick-Out Grip & Stand" [ref=e435] [cursor=pointer]:
+                        - /url: /en-us/new-and-featured/kick-out-grip-and-stand
+                        - img "Kick-Out Grip & Stand" [ref=e438]
+                        - generic:
+                          - generic [aria-hidden]: Kick-Out Grip & Stand
+                    - group "17 / 36" [ref=e439]:
+                      - link "Kick-Out Wallet & Stand" [ref=e440] [cursor=pointer]:
+                        - /url: /en-us/new-and-featured/kick-out-wallet-and-stand
+                        - img "Kick-Out Wallet & Stand" [ref=e443]
+                        - generic:
+                          - generic [aria-hidden]: Kick-Out Wallet & Stand
+                    - group "18 / 36" [ref=e444]:
+                      - link "Bailey Hikawa" [ref=e445] [cursor=pointer]:
+                        - /url: /en-us/new-and-featured/bailey-hikawa
+                        - img "Bailey Hikawa" [ref=e448]
+                        - generic:
+                          - generic [aria-hidden]: Bailey Hikawa
+                    - group "19 / 36" [ref=e449]:
+                      - link "Electric Picks" [ref=e450] [cursor=pointer]:
+                        - /url: /en-us/new-and-featured/electric-picks
+                        - img "Electric Picks" [ref=e453]
+                        - generic:
+                          - generic [aria-hidden]: Electric Picks
+                    - group "20 / 36" [ref=e454]:
+                      - link "ACOTAR" [ref=e455] [cursor=pointer]:
+                        - /url: /en-us/new-and-featured/acotar
+                        - img "ACOTAR" [ref=e458]
+                        - generic:
+                          - generic [aria-hidden]: ACOTAR
+                    - group "21 / 36" [ref=e459]:
+                      - link "Food Truck" [ref=e460] [cursor=pointer]:
+                        - /url: /en-us/new-and-featured/food-truck
+                        - img "Food Truck" [ref=e463]
+                        - generic:
+                          - generic [aria-hidden]: Food Truck
+                    - group "22 / 36" [ref=e464]:
+                      - link "Toy Story" [ref=e465] [cursor=pointer]:
+                        - /url: /en-us/new-and-featured/toy-story
+                        - img "Toy Story" [ref=e468]
+                        - generic:
+                          - generic [aria-hidden]: Toy Story
+                    - group "23 / 36" [ref=e469]:
+                      - link "Squishy Tidepool" [ref=e470] [cursor=pointer]:
+                        - /url: /en-us/new-and-featured/squishy-tidepool
+                        - img "Squishy Tidepool" [ref=e473]
+                        - generic:
+                          - generic [aria-hidden]: Squishy Tidepool
+                    - group "24 / 36" [ref=e474]:
+                      - link "Happiness Project" [ref=e475] [cursor=pointer]:
+                        - /url: /en-us/new-and-featured/happiness-project
+                        - img "Happiness Project" [ref=e478]
+                        - generic:
+                          - generic [aria-hidden]: Happiness Project
+                    - group "25 / 36" [ref=e479]:
+                      - link "Disney Luxe" [ref=e480] [cursor=pointer]:
+                        - /url: /en-us/new-and-featured/disney-luxe
+                        - img "Disney Luxe" [ref=e483]
+                        - generic:
+                          - generic [aria-hidden]: Disney Luxe
+                    - group "26 / 36" [ref=e484]:
+                      - link "Star Wars Mandalorian" [ref=e485] [cursor=pointer]:
+                        - /url: /en-us/new-and-featured/star-wars-mandalorian
+                        - img "Star Wars Mandalorian" [ref=e488]
+                        - generic:
+                          - generic [aria-hidden]: Star Wars Mandalorian
+                    - group "27 / 36" [ref=e489]:
+                      - link "Made For Mom" [ref=e490] [cursor=pointer]:
+                        - /url: /en-us/new-and-featured/made-for-mom
+                        - img "Made For Mom" [ref=e493]
+                        - generic:
+                          - generic [aria-hidden]: Made For Mom
+                    - group "28 / 36" [ref=e494]:
+                      - link "Gilded" [ref=e495] [cursor=pointer]:
+                        - /url: /en-us/new-and-featured/gilded
+                        - img "Gilded" [ref=e498]
+                        - generic:
+                          - generic [aria-hidden]: Gilded
+                    - group "29 / 36" [ref=e499]:
+                      - link "Sunset Oasis" [ref=e500] [cursor=pointer]:
+                        - /url: /en-us/new-and-featured/sunset-oasis
+                        - img "Sunset Oasis" [ref=e503]
+                        - generic:
+                          - generic [aria-hidden]: Sunset Oasis
+                    - group "30 / 36" [ref=e504]:
+                      - link "I’m Toast" [ref=e505] [cursor=pointer]:
+                        - /url: /en-us/new-and-featured/i%E2%80%99m-toast
+                        - img "I’m Toast" [ref=e508]
+                        - generic:
+                          - generic [aria-hidden]: I’m Toast
+                    - group "31 / 36" [ref=e509]:
+                      - link "Pokémon Day and Night" [ref=e510] [cursor=pointer]:
+                        - /url: /en-us/new-and-featured/pok%C3%A9mon-day-and-night
+                        - img "Pokémon Day and Night" [ref=e513]
+                        - generic:
+                          - generic [aria-hidden]: Pokémon Day and Night
+                    - group "32 / 36" [ref=e514]:
+                      - link "Crescent City" [ref=e515] [cursor=pointer]:
+                        - /url: /en-us/new-and-featured/crescent-city
+                        - img "Crescent City" [ref=e518]
+                        - generic:
+                          - generic [aria-hidden]: Crescent City
+                    - group "33 / 36" [ref=e519]:
+                      - link "Viva" [ref=e520] [cursor=pointer]:
+                        - /url: /en-us/new-and-featured/viva
+                        - img "Viva" [ref=e523]
+                        - generic:
+                          - generic [aria-hidden]: Viva
+                    - group "34 / 36" [ref=e524]:
+                      - link "One Piece" [ref=e525] [cursor=pointer]:
+                        - /url: /en-us/new-and-featured/one-piece
+                        - img "One Piece" [ref=e528]
+                        - generic:
+                          - generic [aria-hidden]: One Piece
+                    - group "35 / 36" [ref=e529]:
+                      - link "Something Sweet" [ref=e530] [cursor=pointer]:
+                        - /url: /en-us/new-and-featured/something-sweet
+                        - img "Something Sweet" [ref=e533]
+                        - generic:
+                          - generic [aria-hidden]: Something Sweet
+                    - group "36 / 36" [ref=e534]:
+                      - link "Bookish Vol. 3" [ref=e535] [cursor=pointer]:
+                        - /url: /en-us/new-and-featured/bookish-vol.-3
+                        - img "Bookish Vol. 3" [ref=e538]
+                        - generic:
+                          - generic [aria-hidden]: Bookish Vol. 3
+                    - group "1 / 36" [ref=e539]:
+                      - link "New Neutrals" [ref=e540] [cursor=pointer]:
+                        - /url: /en-us/new-and-featured/new-neutrals
+                        - img "New Neutrals" [ref=e543]
+                        - generic [ref=e544]: New
+                        - generic:
+                          - generic [aria-hidden]: New Neutrals
+                    - group "2 / 36" [ref=e546]:
+                      - link "Low-Pro" [ref=e547] [cursor=pointer]:
+                        - /url: /en-us/new-and-featured/low-pro
+                        - img "Low-Pro" [ref=e550]
+                        - generic:
+                          - generic [aria-hidden]: Low-Pro
+                    - group "3 / 36" [ref=e551]:
+                      - link "Miffy" [ref=e552] [cursor=pointer]:
+                        - /url: /en-us/new-and-featured/miffy
+                        - img "Miffy" [ref=e555]
+                        - generic:
+                          - generic [aria-hidden]: Miffy
+                    - group "4 / 36" [ref=e556]:
+                      - link "Bookish Vol. 4" [ref=e557] [cursor=pointer]:
+                        - /url: /en-us/new-and-featured/bookish-vol.-4
+                        - img "Bookish Vol. 4" [ref=e560]
+                        - generic:
+                          - generic [aria-hidden]: Bookish Vol. 4
+                    - group "5 / 36" [ref=e561]:
+                      - link "Hello Kitty® and Friends Halloween" [ref=e562] [cursor=pointer]:
+                        - /url: /en-us/new-and-featured/hello-kitty%C2%AE-and-friends-halloween
+                        - img "Hello Kitty® and Friends Halloween" [ref=e565]
+                        - generic:
+                          - generic [aria-hidden]: Hello Kitty® and Friends Halloween
+                  - button "Previous slide" [ref=e566] [cursor=pointer]: 
+                  - button "Next slide" [ref=e567] [cursor=pointer]: 
+              - text:  
+          - generic [ref=e575]:
+            - generic [ref=e576]:
+              - generic [ref=e577]: MagSafe Compatible
+              - generic [ref=e582]: Licensed Grips
+              - generic [ref=e587]: 290+ million sold
+            - generic [ref=e592]:
+              - generic [ref=e593]: MagSafe Compatible
+              - generic [ref=e598]: Licensed Grips
+              - generic [ref=e603]: 290+ million sold
+            - generic [ref=e608]:
+              - generic [ref=e609]: MagSafe Compatible
+              - generic [ref=e614]: Licensed Grips
+              - generic [ref=e619]: 290+ million sold
+            - generic [ref=e624]:
+              - generic [ref=e625]: MagSafe Compatible
+              - generic [ref=e630]: Licensed Grips
+              - generic [ref=e635]: 290+ million sold
+            - generic [ref=e640]:
+              - generic [ref=e641]: MagSafe Compatible
+              - generic [ref=e646]: Licensed Grips
+              - generic [ref=e651]: 290+ million sold
+          - generic [ref=e661]:
+            - heading "Your Phone, Your Custom Design" [level=2] [ref=e663]
+            - generic [ref=e664]:
+              - link [ref=e669] [cursor=pointer]:
+                - /url: ""
+              - generic [ref=e676]:
+                - paragraph [ref=e678]: Customize a MagSafe grip, case, or wallet with your photos that matter most
+                - link "Shop Custom" [ref=e681] [cursor=pointer]:
+                  - /url: https://www.popsockets.com/en-us/pages/custom-ai.html
+          - generic [ref=e691]:
+            - heading "Best Sellers" [level=2] [ref=e692]
+            - region "Carousel" [ref=e693]:
+              - generic [ref=e695]:
+                - group "26 / 30" [ref=e696]:
+                  - generic [ref=e698]:
+                    - generic [ref=e699]:
+                      - button "Add to cart about Zed MagSafe PopWallet+" [ref=e701] [cursor=pointer]:
+                        - generic [aria-hidden] [ref=e702]: 
+                        - text: 
+                      - link [aria-hidden] [ref=e703] [cursor=pointer]:
+                        - /url: /en-us/p/wallets/zed-%E2%80%94-magsafe-popwallet-/807230.html
+                        - generic [aria-hidden]:
+                          - generic: 50% Off
+                    - link "Zed MagSafe PopWallet+" [ref=e708] [cursor=pointer]:
+                      - /url: /en-us/p/wallets/zed-%E2%80%94-magsafe-popwallet-/807230.html
+                      - generic [ref=e709]: Zed
+                      - generic [ref=e710]: MagSafe PopWallet+
+                    - generic [ref=e713]:
+                      - deletion [ref=e714]:
+                        - generic [ref=e716]:
+                          - generic [ref=e717]: Price reduced from
+                          - text: ₹ 4,400
+                          - generic [ref=e718]: to
+                      - generic [ref=e719]: ₹ 2,200
+                - group "27 / 30" [ref=e720]:
+                  - generic [ref=e722]:
+                    - generic [ref=e723]:
+                      - button "Add to cart about Graveyard Dance iPhone 17 Pro Max MagSafe Case" [ref=e725] [cursor=pointer]:
+                        - generic [aria-hidden] [ref=e726]: 
+                        - text: 
+                      - link [aria-hidden] [ref=e727] [cursor=pointer]:
+                        - /url: /en-us/p/cases/graveyard-dance-%E2%80%94-iphone-17-pro-max-magsafe-case/712215.html
+                        - generic [aria-hidden]:
+                          - generic:
+                            - paragraph: Case Only
+                    - link "<p>Case Only</p> Graveyard Dance iPhone 17 Pro Max MagSafe Case" [ref=e732] [cursor=pointer]:
+                      - /url: /en-us/p/cases/graveyard-dance-%E2%80%94-iphone-17-pro-max-magsafe-case/712215.html
+                      - generic [ref=e733]: Graveyard Dance
+                      - generic [ref=e734]: MagSafe PopCase
+                    - generic [ref=e735]: ₹ 4,400
+                - group "28 / 30" [ref=e739]:
+                  - generic [ref=e741]:
+                    - generic [ref=e742]:
+                      - button "Add to cart about Crystal Circle To The Stars Who Listen MagSafe PopGrip" [ref=e744] [cursor=pointer]:
+                        - generic [aria-hidden] [ref=e745]: 
+                        - text: 
+                      - link [aria-hidden] [ref=e746] [cursor=pointer]:
+                        - /url: /en-us/p/grips/crystal-circle-to-the-stars-who-listen-%E2%80%94-magsafe-popgrip/118315.html
+                        - generic [aria-hidden]:
+                          - generic:
+                            - paragraph: Sarah J. Maas
+                    - link "<p>Sarah J. Maas</p> Crystal Circle To The Stars Who Listen MagSafe PopGrip" [ref=e751] [cursor=pointer]:
+                      - /url: /en-us/p/grips/crystal-circle-to-the-stars-who-listen-%E2%80%94-magsafe-popgrip/118315.html
+                      - generic [ref=e752]: Crystal Circle To The Stars Who Listen
+                      - generic [ref=e753]: MagSafe PopGrip
+                    - generic [ref=e754]: ₹ 4,400
+                - group "29 / 30" [ref=e758]:
+                  - generic [ref=e760]:
+                    - generic [ref=e761]:
+                      - button "Add to cart about Black MagSafe Car Vent Mount" [ref=e763] [cursor=pointer]:
+                        - generic [aria-hidden] [ref=e764]: 
+                        - text: 
+                      - link [aria-hidden] [ref=e765] [cursor=pointer]:
+                        - /url: /en-us/p/accessories/mounts/black-%E2%80%94-magsafe-car-vent-mount/806611.html
+                    - link "Black MagSafe Car Vent Mount" [ref=e770] [cursor=pointer]:
+                      - /url: /en-us/p/accessories/mounts/black-%E2%80%94-magsafe-car-vent-mount/806611.html
+                      - generic [ref=e771]: Black
+                      - generic [ref=e772]: MagSafe Car Vent Mount
+                    - generic [ref=e773]: ₹ 3,300
+                - group "30 / 30" [ref=e777]:
+                  - generic [ref=e779]:
+                    - generic [ref=e780]:
+                      - button "Add to cart about Heart Queen iPhone 17 Pro Max MagSafe Case" [ref=e782] [cursor=pointer]:
+                        - generic [aria-hidden] [ref=e783]: 
+                        - text: 
+                      - link [aria-hidden] [ref=e784] [cursor=pointer]:
+                        - /url: /en-us/p/cases/heart-queen-%E2%80%94-iphone-17-pro-max-magsafe-case/705228.html
+                        - generic [aria-hidden]:
+                          - generic:
+                            - paragraph: Case Only
+                    - link "<p>Case Only</p> Heart Queen iPhone 17 Pro Max MagSafe Case" [ref=e789] [cursor=pointer]:
+                      - /url: /en-us/p/cases/heart-queen-%E2%80%94-iphone-17-pro-max-magsafe-case/705228.html
+                      - generic [ref=e790]: Heart Queen
+                      - generic [ref=e791]: MagSafe PopCase
+                    - generic [ref=e792]: ₹ 4,400
+                - group "1 / 30" [ref=e796]:
+                  - generic [ref=e798]:
+                    - generic [ref=e799]:
+                      - button "Add to cart about Clear iPhone 17 Pro Max MagSafe Case" [ref=e801] [cursor=pointer]:
+                        - generic [aria-hidden] [ref=e802]: 
+                        - text: 
+                      - link [aria-hidden] [ref=e803] [cursor=pointer]:
+                        - /url: /en-us/p/cases/shop-by-device/iphone/iphone-17-pro-max/clear-%E2%80%94-iphone-17-pro-max-magsafe-case/705907.html
+                        - generic [aria-hidden]:
+                          - generic:
+                            - paragraph: Case Only
+                    - link "<p>Case Only</p> Clear iPhone 17 Pro Max MagSafe Case" [ref=e808] [cursor=pointer]:
+                      - /url: /en-us/p/cases/shop-by-device/iphone/iphone-17-pro-max/clear-%E2%80%94-iphone-17-pro-max-magsafe-case/705907.html
+                      - generic [ref=e809]: Clear
+                      - generic [ref=e810]: MagSafe PopCase
+                    - generic [ref=e811]: ₹ 4,400
+                - group "2 / 30" [ref=e815]:
+                  - generic [ref=e817]:
+                    - generic [ref=e818]:
+                      - button "Add to cart about Blue Aura MagSafe Low-Pro Grip & Stand" [ref=e820] [cursor=pointer]:
+                        - generic [aria-hidden] [ref=e821]: 
+                        - text: 
+                      - link [aria-hidden] [ref=e822] [cursor=pointer]:
+                        - /url: /en-us/p/grips/blue-aura-%E2%80%94--magsafe-low-pro-grip-and-stand/809726.html
+                    - link "Blue Aura MagSafe Low-Pro Grip & Stand" [ref=e827] [cursor=pointer]:
+                      - /url: /en-us/p/grips/blue-aura-%E2%80%94--magsafe-low-pro-grip-and-stand/809726.html
+                      - generic [ref=e828]: Blue Aura
+                      - generic [ref=e829]: MagSafe Low-Pro Grip & Stand
+                    - generic [ref=e830]: ₹ 4,400
+                - group "3 / 30" [ref=e834]:
+                  - generic [ref=e836]:
+                    - generic [ref=e837]:
+                      - button "Add to cart about Black MagSafe Kick-Out PopWallet+ & Stand" [ref=e839] [cursor=pointer]:
+                        - generic [aria-hidden] [ref=e840]: 
+                        - text: 
+                      - link [aria-hidden] [ref=e841] [cursor=pointer]:
+                        - /url: /en-us/p/wallets/black-%E2%80%94-magsafe-kick-out-popwallet--and-stand/809345.html
+                        - generic [aria-hidden]:
+                          - generic:
+                            - paragraph: Portrait Mode
+                    - link "<p>Portrait Mode</p> Black MagSafe Kick-Out PopWallet+ & Stand" [ref=e846] [cursor=pointer]:
+                      - /url: /en-us/p/wallets/black-%E2%80%94-magsafe-kick-out-popwallet--and-stand/809345.html
+                      - generic [ref=e847]: Black
+                      - generic [ref=e848]: MagSafe Kick-Out PopWallet+ & Stand
+                    - generic [ref=e849]: ₹ 5,500
+                - group "4 / 30" [ref=e853]:
+                  - generic [ref=e855]:
+                    - generic [ref=e856]:
+                      - button "Add to cart about Dragon Sage iPhone 17 Pro Max MagSafe Case" [ref=e858] [cursor=pointer]:
+                        - generic [aria-hidden] [ref=e859]: 
+                        - text: 
+                      - link [aria-hidden] [ref=e860] [cursor=pointer]:
+                        - /url: /en-us/p/cases/shop-by-device/iphone/iphone-17-pro-max/dragon-sage-%E2%80%94-iphone-17-pro-max-magsafe-case/705854.html
+                        - generic [aria-hidden]:
+                          - generic:
+                            - paragraph: Case Only
+                    - link "<p>Case Only</p> Dragon Sage iPhone 17 Pro Max MagSafe Case" [ref=e865] [cursor=pointer]:
+                      - /url: /en-us/p/cases/shop-by-device/iphone/iphone-17-pro-max/dragon-sage-%E2%80%94-iphone-17-pro-max-magsafe-case/705854.html
+                      - generic [ref=e866]: Dragon Sage
+                      - generic [ref=e867]: MagSafe PopCase
+                    - generic [ref=e868]: ₹ 4,400
+                - group "5 / 30" [ref=e872]:
+                  - generic [ref=e874]:
+                    - generic [ref=e875]:
+                      - button "Add to cart about Black MagSafe Kick-Out Grip & Stand" [ref=e877] [cursor=pointer]:
+                        - generic [aria-hidden] [ref=e878]: 
+                        - text: 
+                      - link [aria-hidden] [ref=e879] [cursor=pointer]:
+                        - /url: /en-us/p/grips/black-%E2%80%94-magsafe-kick-out-grip-and-stand/807622.html
+                        - generic [aria-hidden]:
+                          - generic:
+                            - paragraph: Portrait Mode
+                    - link "<p>Portrait Mode</p> Black MagSafe Kick-Out Grip & Stand" [ref=e884] [cursor=pointer]:
+                      - /url: /en-us/p/grips/black-%E2%80%94-magsafe-kick-out-grip-and-stand/807622.html
+                      - generic [ref=e885]: Black
+                      - generic [ref=e886]: MagSafe Kick-Out Grip & Stand
+                    - generic [ref=e887]: ₹ 4,400
+                - group "6 / 30" [ref=e891]:
+                  - generic [ref=e893]:
+                    - generic [ref=e894]:
+                      - button "Add to cart about Metallic Blue Sigh MagSafe Suction Mount" [ref=e896] [cursor=pointer]:
+                        - generic [aria-hidden] [ref=e897]: 
+                        - text: 
+                      - link [aria-hidden] [ref=e898] [cursor=pointer]:
+                        - /url: /en-us/p/accessories/mounts/metallic-blue-sigh-%E2%80%94-magsafe-suction-mount/702549.html
+                        - generic [aria-hidden]:
+                          - generic: 50% Off
+                    - link "Metallic Blue Sigh MagSafe Suction Mount" [ref=e903] [cursor=pointer]:
+                      - /url: /en-us/p/accessories/mounts/metallic-blue-sigh-%E2%80%94-magsafe-suction-mount/702549.html
+                      - generic [ref=e904]: Metallic Blue Sigh
+                      - generic [ref=e905]: MagSafe Suction Mount
+                    - generic [ref=e908]:
+                      - deletion [ref=e909]:
+                        - generic [ref=e911]:
+                          - generic [ref=e912]: Price reduced from
+                          - text: ₹ 3,300
+                          - generic [ref=e913]: to
+                      - generic [ref=e914]: ₹ 1,650
+                - group "7 / 30" [ref=e915]:
+                  - generic [ref=e917]:
+                    - generic [ref=e918]:
+                      - button "Add to cart about Its Great Pumpkin iPhone 17 Pro Max MagSafe Case" [ref=e920] [cursor=pointer]:
+                        - generic [aria-hidden] [ref=e921]: 
+                        - text: 
+                      - link [aria-hidden] [ref=e922] [cursor=pointer]:
+                        - /url: /en-us/p/cases/its-great-pumpkin-%E2%80%94-iphone-17-pro-max-magsafe-case/116665.html
+                        - generic [aria-hidden]:
+                          - generic:
+                            - paragraph: Peanuts
+                            - paragraph: Case + Grip
+                    - link "<p>Peanuts</p><p>Case + <img src=\"https://www.popsockets.com/dw/image/v2/BFSM_PRD/on/demandware.static/-/Library-Sites-AutobahnSharedLibrary/default/uicon.png\" alt=\"icon\"> Grip </p> Its Great Pumpkin iPhone 17 Pro Max MagSafe Case" [ref=e927] [cursor=pointer]:
+                      - /url: /en-us/p/cases/its-great-pumpkin-%E2%80%94-iphone-17-pro-max-magsafe-case/116665.html
+                      - generic [ref=e928]: Its Great Pumpkin
+                      - generic [ref=e929]: MagSafe PopCase
+                    - generic [ref=e930]: ₹ 7,150
+                - group "8 / 30" [ref=e934]:
+                  - generic [ref=e936]:
+                    - generic [ref=e937]:
+                      - button "Add to cart about Enamel Dragonling MagSafe PopGrip" [ref=e939] [cursor=pointer]:
+                        - generic [aria-hidden] [ref=e940]: 
+                        - text: 
+                      - link [aria-hidden] [ref=e941] [cursor=pointer]:
+                        - /url: /en-us/p/grips/enamel-dragonling-%E2%80%94-magsafe-popgrip/809937.html
+                    - link "Enamel Dragonling MagSafe PopGrip" [ref=e946] [cursor=pointer]:
+                      - /url: /en-us/p/grips/enamel-dragonling-%E2%80%94-magsafe-popgrip/809937.html
+                      - generic [ref=e947]: Enamel Dragonling
+                      - generic [ref=e948]: MagSafe PopGrip
+                    - generic [ref=e949]: ₹ 4,400
+                - group "9 / 30" [ref=e953]:
+                  - generic [ref=e955]:
+                    - generic [ref=e956]:
+                      - button "Add to cart about Coral Pearl Clam Charm Phone Wristlet" [ref=e958] [cursor=pointer]:
+                        - generic [aria-hidden] [ref=e959]: 
+                        - text: 
+                      - link [aria-hidden] [ref=e960] [cursor=pointer]:
+                        - /url: /en-us/p/accessories/coral-pearl-clam-charm-%E2%80%94-phone-wristlet/114925.html
+                        - generic [aria-hidden]:
+                          - generic:
+                            - paragraph: Electric Picks
+                    - link "<p>Electric Picks</p> Coral Pearl Clam Charm Phone Wristlet" [ref=e965] [cursor=pointer]:
+                      - /url: /en-us/p/accessories/coral-pearl-clam-charm-%E2%80%94-phone-wristlet/114925.html
+                      - generic [ref=e966]: Coral Pearl Clam Charm
+                      - generic [ref=e967]: Phone Wristlet
+                    - generic [ref=e968]: ₹ 2,200
+                - group "10 / 30" [ref=e972]:
+                  - generic [ref=e974]:
+                    - generic [ref=e975]:
+                      - button "Add to cart about Storied Shelves Green iPhone 17 Pro Max MagSafe Case" [ref=e977] [cursor=pointer]:
+                        - generic [aria-hidden] [ref=e978]: 
+                        - text: 
+                      - link [aria-hidden] [ref=e979] [cursor=pointer]:
+                        - /url: /en-us/p/cases/storied-shelves-green-%E2%80%94-iphone-17-pro-max-magsafe-case/706604.html
+                        - generic [aria-hidden]:
+                          - generic:
+                            - paragraph: Case Only
+                    - link "<p>Case Only</p> Storied Shelves Green iPhone 17 Pro Max MagSafe Case" [ref=e984] [cursor=pointer]:
+                      - /url: /en-us/p/cases/storied-shelves-green-%E2%80%94-iphone-17-pro-max-magsafe-case/706604.html
+                      - generic [ref=e985]: Storied Shelves Green
+                      - generic [ref=e986]: MagSafe PopCase
+                    - generic [ref=e987]: ₹ 4,400
+                - group "11 / 30" [ref=e991]:
+                  - generic [ref=e993]:
+                    - generic [ref=e994]:
+                      - button "Add to cart about Black iPhone 17 Pro Low-Pro MagSafe Case" [ref=e996] [cursor=pointer]:
+                        - generic [aria-hidden] [ref=e997]: 
+                        - text: 
+                      - link [aria-hidden] [ref=e998] [cursor=pointer]:
+                        - /url: /en-us/p/cases/black-%E2%80%94-iphone-17-pro-low-pro-magsafe-case/810200.html
+                    - link "Black iPhone 17 Pro Low-Pro MagSafe Case" [ref=e1003] [cursor=pointer]:
+                      - /url: /en-us/p/cases/black-%E2%80%94-iphone-17-pro-low-pro-magsafe-case/810200.html
+                      - generic [ref=e1004]: Black
+                      - generic [ref=e1005]: MagSafe PopCase
+                    - generic [ref=e1006]: ₹ 6,600
+                - group "12 / 30" [ref=e1010]:
+                  - generic [ref=e1012]:
+                    - generic [ref=e1013]:
+                      - button "Add to cart about Pale Lavender Softgoods MagSafe PopWallet+" [ref=e1015] [cursor=pointer]:
+                        - generic [aria-hidden] [ref=e1016]: 
+                        - text: 
+                      - link [aria-hidden] [ref=e1017] [cursor=pointer]:
+                        - /url: /en-us/p/magsafe/pale-lavender-%E2%80%94--softgoods-magsafe-popwallet-/707909.html
+                        - generic [aria-hidden]:
+                          - generic: 50% Off
+                    - link "Pale Lavender Softgoods MagSafe PopWallet+" [ref=e1022] [cursor=pointer]:
+                      - /url: /en-us/p/magsafe/pale-lavender-%E2%80%94--softgoods-magsafe-popwallet-/707909.html
+                      - generic [ref=e1023]: Pale Lavender
+                      - generic [ref=e1024]: Softgoods MagSafe PopWallet+
+                    - generic [ref=e1027]:
+                      - deletion [ref=e1028]:
+                        - generic [ref=e1030]:
+                          - generic [ref=e1031]: Price reduced from
+                          - text: ₹ 5,500
+                          - generic [ref=e1032]: to
+                      - generic [ref=e1033]: ₹ 2,750
+                - group "13 / 30" [ref=e1034]:
+                  - generic [ref=e1036]:
+                    - generic [ref=e1037]:
+                      - button "Add to cart about Latte iPhone 17 Pro Max MagSafe Case" [ref=e1039] [cursor=pointer]:
+                        - generic [aria-hidden] [ref=e1040]: 
+                        - text: 
+                      - link [aria-hidden] [ref=e1041] [cursor=pointer]:
+                        - /url: /en-us/p/cases/shop-by-device/iphone/iphone-17-pro-max/latte-%E2%80%94-iphone-17-pro-max-magsafe-case/705919.html
+                        - generic [aria-hidden]:
+                          - generic:
+                            - paragraph: Case Only
+                    - link "<p>Case Only</p> Latte iPhone 17 Pro Max MagSafe Case" [ref=e1046] [cursor=pointer]:
+                      - /url: /en-us/p/cases/shop-by-device/iphone/iphone-17-pro-max/latte-%E2%80%94-iphone-17-pro-max-magsafe-case/705919.html
+                      - generic [ref=e1047]: Latte
+                      - generic [ref=e1048]: MagSafe PopCase
+                    - generic [ref=e1049]: ₹ 4,400
+                - group "14 / 30" [ref=e1053]:
+                  - generic [ref=e1055]:
+                    - generic [ref=e1056]:
+                      - button "Add to cart about Aluminum Radial Oxblood MagSafe PopGrip" [ref=e1058] [cursor=pointer]:
+                        - generic [aria-hidden] [ref=e1059]: 
+                        - text: 
+                      - link [aria-hidden] [ref=e1060] [cursor=pointer]:
+                        - /url: /en-us/p/magsafe/aluminum-radial-oxblood-%E2%80%94-magsafe-popgrip/807239.html
+                    - link "Aluminum Radial Oxblood MagSafe PopGrip" [ref=e1065] [cursor=pointer]:
+                      - /url: /en-us/p/magsafe/aluminum-radial-oxblood-%E2%80%94-magsafe-popgrip/807239.html
+                      - generic [ref=e1066]: Aluminum Radial Oxblood
+                      - generic [ref=e1067]: MagSafe PopGrip
+                    - generic [ref=e1068]: ₹ 3,850
+                - group "15 / 30" [ref=e1072]:
+                  - generic [ref=e1074]:
+                    - generic [ref=e1075]:
+                      - button "Add to cart about Black MagSafe PopWallet+" [ref=e1077] [cursor=pointer]:
+                        - generic [aria-hidden] [ref=e1078]: 
+                        - text: 
+                      - link [aria-hidden] [ref=e1079] [cursor=pointer]:
+                        - /url: /en-us/p/magsafe-wallets/black-%E2%80%94-magsafe-popwallet-/806922.html
+                    - link "Black MagSafe PopWallet+" [ref=e1084] [cursor=pointer]:
+                      - /url: /en-us/p/magsafe-wallets/black-%E2%80%94-magsafe-popwallet-/806922.html
+                      - generic [ref=e1085]: Black
+                      - generic [ref=e1086]: MagSafe PopWallet+
+                    - generic [ref=e1087]: ₹ 4,400
+                - group "16 / 30" [ref=e1091]:
+                  - generic [ref=e1093]:
+                    - generic [ref=e1094]:
+                      - button "Add to cart about Houndstooth Bleige iPhone 17 Pro Max MagSafe Case" [ref=e1096] [cursor=pointer]:
+                        - generic [aria-hidden] [ref=e1097]: 
+                        - text: 
+                      - link [aria-hidden] [ref=e1098] [cursor=pointer]:
+                        - /url: /en-us/p/cases/houndstooth-bleige-%E2%80%94-iphone-17-pro-max-magsafe-case/711715.html
+                        - generic [aria-hidden]:
+                          - generic:
+                            - paragraph: Case Only
+                    - link "<p>Case Only</p> Houndstooth Bleige iPhone 17 Pro Max MagSafe Case" [ref=e1103] [cursor=pointer]:
+                      - /url: /en-us/p/cases/houndstooth-bleige-%E2%80%94-iphone-17-pro-max-magsafe-case/711715.html
+                      - generic [ref=e1104]: Houndstooth Bleige
+                      - generic [ref=e1105]: MagSafe PopCase
+                    - generic [ref=e1106]: ₹ 4,400
+                - group "17 / 30" [ref=e1110]:
+                  - generic [ref=e1112]:
+                    - generic [ref=e1113]:
+                      - button "Add to cart about Clear MagSafe PopGrip" [ref=e1115] [cursor=pointer]:
+                        - generic [aria-hidden] [ref=e1116]: 
+                        - text: 
+                      - link [aria-hidden] [ref=e1117] [cursor=pointer]:
+                        - /url: /en-us/p/magsafe/clear-%E2%80%94-magsafe-popgrip/806827.html
+                    - link "Clear MagSafe PopGrip" [ref=e1122] [cursor=pointer]:
+                      - /url: /en-us/p/magsafe/clear-%E2%80%94-magsafe-popgrip/806827.html
+                      - generic [ref=e1123]: Clear
+                      - generic [ref=e1124]: MagSafe PopGrip
+                    - generic [ref=e1125]: ₹ 3,300
+                - group "18 / 30" [ref=e1129]:
+                  - generic [ref=e1131]:
+                    - generic [ref=e1132]:
+                      - button "Add to cart about Spooktastic Night iPhone 17 Pro Max MagSafe Case" [ref=e1134] [cursor=pointer]:
+                        - generic [aria-hidden] [ref=e1135]: 
+                        - text: 
+                      - link [aria-hidden] [ref=e1136] [cursor=pointer]:
+                        - /url: /en-us/p/new-and-featured/disney-pumpkin-patch/spooktastic-night-%E2%80%94-iphone-17-pro-max-magsafe-case/116864.html
+                        - generic [aria-hidden]:
+                          - generic:
+                            - paragraph: Case Only
+                            - paragraph: Disney
+                    - link "<p>Case Only</p><p>Disney</p> Spooktastic Night iPhone 17 Pro Max MagSafe Case" [ref=e1141] [cursor=pointer]:
+                      - /url: /en-us/p/new-and-featured/disney-pumpkin-patch/spooktastic-night-%E2%80%94-iphone-17-pro-max-magsafe-case/116864.html
+                      - generic [ref=e1142]: Spooktastic Night
+                      - generic [ref=e1143]: MagSafe PopCase
+                    - generic [ref=e1144]: ₹ 4,950
+                - group "19 / 30" [ref=e1148]:
+                  - generic [ref=e1150]:
+                    - generic [ref=e1151]:
+                      - button "Add to cart about One More Chapter Gloss MagSafe PopGrip" [ref=e1153] [cursor=pointer]:
+                        - generic [aria-hidden] [ref=e1154]: 
+                        - text: 
+                      - link [aria-hidden] [ref=e1155] [cursor=pointer]:
+                        - /url: /en-us/p/grips/one-more-chapter-gloss-%E2%80%94-magsafe-popgrip/807593.html
+                    - link "One More Chapter Gloss MagSafe PopGrip" [ref=e1160] [cursor=pointer]:
+                      - /url: /en-us/p/grips/one-more-chapter-gloss-%E2%80%94-magsafe-popgrip/807593.html
+                      - generic [ref=e1161]: One More Chapter Gloss
+                      - generic [ref=e1162]: MagSafe PopGrip
+                    - generic [ref=e1163]: ₹ 3,300
+                - group "20 / 30" [ref=e1167]:
+                  - generic [ref=e1169]:
+                    - generic [ref=e1170]:
+                      - button "Add to cart about Black Car & Desk Mount" [ref=e1172] [cursor=pointer]:
+                        - generic [aria-hidden] [ref=e1173]: 
+                        - text: 
+                      - link [aria-hidden] [ref=e1174] [cursor=pointer]:
+                        - /url: /en-us/p/accessories/mounts/desk-and-dash-mount/black-%E2%80%94-car-and-desk-mount/802465.html
+                    - link "Black Car & Desk Mount" [ref=e1179] [cursor=pointer]:
+                      - /url: /en-us/p/accessories/mounts/desk-and-dash-mount/black-%E2%80%94-car-and-desk-mount/802465.html
+                      - generic [ref=e1180]: Black
+                      - generic [ref=e1181]: Car & Desk Mount
+                    - generic [ref=e1182]: ₹ 3,300
+                - group "21 / 30" [ref=e1186]:
+                  - generic [ref=e1188]:
+                    - generic [ref=e1189]:
+                      - button "Add to cart about Cottage Tutu Blue iPhone 17 Pro Max MagSafe Case" [ref=e1191] [cursor=pointer]:
+                        - generic [aria-hidden] [ref=e1192]: 
+                        - text: 
+                      - link [aria-hidden] [ref=e1193] [cursor=pointer]:
+                        - /url: /en-us/p/magsafe/cottage-tutu-blue-%E2%80%94-iphone-17-pro-max-magsafe-case/706850.html
+                        - generic [aria-hidden]:
+                          - generic:
+                            - paragraph: Case Only
+                    - link "<p>Case Only</p> Cottage Tutu Blue iPhone 17 Pro Max MagSafe Case" [ref=e1198] [cursor=pointer]:
+                      - /url: /en-us/p/magsafe/cottage-tutu-blue-%E2%80%94-iphone-17-pro-max-magsafe-case/706850.html
+                      - generic [ref=e1199]: Cottage Tutu Blue
+                      - generic [ref=e1200]: MagSafe PopCase
+                    - generic [ref=e1201]: ₹ 4,400
+                - group "22 / 30" [ref=e1205]:
+                  - generic [ref=e1207]:
+                    - generic [ref=e1208]:
+                      - button "Add to cart about Ditsy Floral Noir MagSafe PopGrip" [ref=e1210] [cursor=pointer]:
+                        - generic [aria-hidden] [ref=e1211]: 
+                        - text: 
+                      - link [aria-hidden] [ref=e1212] [cursor=pointer]:
+                        - /url: /en-us/p/grips/ditsy-floral-noir-%E2%80%94-magsafe-popgrip/721936.html
+                    - link "Ditsy Floral Noir MagSafe PopGrip" [ref=e1217] [cursor=pointer]:
+                      - /url: /en-us/p/grips/ditsy-floral-noir-%E2%80%94-magsafe-popgrip/721936.html
+                      - generic [ref=e1218]: Ditsy Floral Noir
+                      - generic [ref=e1219]: MagSafe PopGrip
+                    - generic [ref=e1220]: ₹ 3,300
+                - group "23 / 30" [ref=e1224]:
+                  - generic [ref=e1226]:
+                    - generic [ref=e1227]:
+                      - button "Add to cart about Aura MagSafe PopWallet+" [ref=e1229] [cursor=pointer]:
+                        - generic [aria-hidden] [ref=e1230]: 
+                        - text: 
+                      - link [aria-hidden] [ref=e1231] [cursor=pointer]:
+                        - /url: /en-us/p/magsafe-wallets/aura-%E2%80%94-magsafe-popwallet-/806867.html
+                    - link "Aura MagSafe PopWallet+" [ref=e1236] [cursor=pointer]:
+                      - /url: /en-us/p/magsafe-wallets/aura-%E2%80%94-magsafe-popwallet-/806867.html
+                      - generic [ref=e1237]: Aura
+                      - generic [ref=e1238]: MagSafe PopWallet+
+                    - generic [ref=e1239]: ₹ 4,400
+                - group "24 / 30" [ref=e1243]:
+                  - generic [ref=e1245]:
+                    - generic [ref=e1246]:
+                      - button "Add to cart about Tapestry Blue iPhone 17 Pro Max MagSafe Case" [ref=e1248] [cursor=pointer]:
+                        - generic [aria-hidden] [ref=e1249]: 
+                        - text: 
+                      - link [aria-hidden] [ref=e1250] [cursor=pointer]:
+                        - /url: /en-us/p/cases/shop-by-device/iphone/iphone-17-pro-max/tapestry-blue-%E2%80%94-iphone-17-pro-max-magsafe-case/710148.html
+                        - generic [aria-hidden]:
+                          - generic:
+                            - paragraph: Case Only
+                    - link "<p>Case Only</p> Tapestry Blue iPhone 17 Pro Max MagSafe Case" [ref=e1255] [cursor=pointer]:
+                      - /url: /en-us/p/cases/shop-by-device/iphone/iphone-17-pro-max/tapestry-blue-%E2%80%94-iphone-17-pro-max-magsafe-case/710148.html
+                      - generic [ref=e1256]: Tapestry Blue
+                      - generic [ref=e1257]: MagSafe PopCase
+                    - generic [ref=e1258]: ₹ 4,400
+                - group "25 / 30" [ref=e1262]:
+                  - generic [ref=e1264]:
+                    - generic [ref=e1265]:
+                      - button "Add to cart about PopOut Hello Kitty MagSafe PopGrip" [ref=e1267] [cursor=pointer]:
+                        - generic [aria-hidden] [ref=e1268]: 
+                        - text: 
+                      - link [aria-hidden] [ref=e1269] [cursor=pointer]:
+                        - /url: /en-us/p/magsafe/popout-hello-kitty-%E2%80%94--magsafe-popgrip/116779.html
+                        - generic [aria-hidden]:
+                          - generic:
+                            - paragraph: Hello Kitty®
+                    - link "<p>Hello Kitty®</p> PopOut Hello Kitty MagSafe PopGrip" [ref=e1274] [cursor=pointer]:
+                      - /url: /en-us/p/magsafe/popout-hello-kitty-%E2%80%94--magsafe-popgrip/116779.html
+                      - generic [ref=e1275]: PopOut Hello Kitty
+                      - generic [ref=e1276]: MagSafe PopGrip
+                    - generic [ref=e1277]: ₹ 4,400
+                - group "26 / 30" [ref=e1281]:
+                  - generic [ref=e1283]:
+                    - generic [ref=e1284]:
+                      - button "Add to cart about Zed MagSafe PopWallet+" [ref=e1286] [cursor=pointer]:
+                        - generic [aria-hidden] [ref=e1287]: 
+                        - text: 
+                      - link [aria-hidden] [ref=e1288] [cursor=pointer]:
+                        - /url: /en-us/p/wallets/zed-%E2%80%94-magsafe-popwallet-/807230.html
+                        - generic [aria-hidden]:
+                          - generic: 50% Off
+                    - link "Zed MagSafe PopWallet+" [ref=e1293] [cursor=pointer]:
+                      - /url: /en-us/p/wallets/zed-%E2%80%94-magsafe-popwallet-/807230.html
+                      - generic [ref=e1294]: Zed
+                      - generic [ref=e1295]: MagSafe PopWallet+
+                    - generic [ref=e1298]:
+                      - deletion [ref=e1299]:
+                        - generic [ref=e1301]:
+                          - generic [ref=e1302]: Price reduced from
+                          - text: ₹ 4,400
+                          - generic [ref=e1303]: to
+                      - generic [ref=e1304]: ₹ 2,200
+                - group "27 / 30" [ref=e1305]:
+                  - generic [ref=e1307]:
+                    - generic [ref=e1308]:
+                      - button "Add to cart about Graveyard Dance iPhone 17 Pro Max MagSafe Case" [ref=e1310] [cursor=pointer]:
+                        - generic [aria-hidden] [ref=e1311]: 
+                        - text: 
+                      - link [aria-hidden] [ref=e1312] [cursor=pointer]:
+                        - /url: /en-us/p/cases/graveyard-dance-%E2%80%94-iphone-17-pro-max-magsafe-case/712215.html
+                        - generic [aria-hidden]:
+                          - generic:
+                            - paragraph: Case Only
+                    - link "<p>Case Only</p> Graveyard Dance iPhone 17 Pro Max MagSafe Case" [ref=e1317] [cursor=pointer]:
+                      - /url: /en-us/p/cases/graveyard-dance-%E2%80%94-iphone-17-pro-max-magsafe-case/712215.html
+                      - generic [ref=e1318]: Graveyard Dance
+                      - generic [ref=e1319]: MagSafe PopCase
+                    - generic [ref=e1320]: ₹ 4,400
+                - group "28 / 30" [ref=e1324]:
+                  - generic [ref=e1326]:
+                    - generic [ref=e1327]:
+                      - button "Add to cart about Crystal Circle To The Stars Who Listen MagSafe PopGrip" [ref=e1329] [cursor=pointer]:
+                        - generic [aria-hidden] [ref=e1330]: 
+                        - text: 
+                      - link [aria-hidden] [ref=e1331] [cursor=pointer]:
+                        - /url: /en-us/p/grips/crystal-circle-to-the-stars-who-listen-%E2%80%94-magsafe-popgrip/118315.html
+                        - generic [aria-hidden]:
+                          - generic:
+                            - paragraph: Sarah J. Maas
+                    - link "<p>Sarah J. Maas</p> Crystal Circle To The Stars Who Listen MagSafe PopGrip" [ref=e1336] [cursor=pointer]:
+                      - /url: /en-us/p/grips/crystal-circle-to-the-stars-who-listen-%E2%80%94-magsafe-popgrip/118315.html
+                      - generic [ref=e1337]: Crystal Circle To The Stars Who Listen
+                      - generic [ref=e1338]: MagSafe PopGrip
+                    - generic [ref=e1339]: ₹ 4,400
+                - group "29 / 30" [ref=e1343]:
+                  - generic [ref=e1345]:
+                    - generic [ref=e1346]:
+                      - button "Add to cart about Black MagSafe Car Vent Mount" [ref=e1348] [cursor=pointer]:
+                        - generic [aria-hidden] [ref=e1349]: 
+                        - text: 
+                      - link [aria-hidden] [ref=e1350] [cursor=pointer]:
+                        - /url: /en-us/p/accessories/mounts/black-%E2%80%94-magsafe-car-vent-mount/806611.html
+                    - link "Black MagSafe Car Vent Mount" [ref=e1355] [cursor=pointer]:
+                      - /url: /en-us/p/accessories/mounts/black-%E2%80%94-magsafe-car-vent-mount/806611.html
+                      - generic [ref=e1356]: Black
+                      - generic [ref=e1357]: MagSafe Car Vent Mount
+                    - generic [ref=e1358]: ₹ 3,300
+                - group "30 / 30" [ref=e1362]:
+                  - generic [ref=e1364]:
+                    - generic [ref=e1365]:
+                      - button "Add to cart about Heart Queen iPhone 17 Pro Max MagSafe Case" [ref=e1367] [cursor=pointer]:
+                        - generic [aria-hidden] [ref=e1368]: 
+                        - text: 
+                      - link [aria-hidden] [ref=e1369] [cursor=pointer]:
+                        - /url: /en-us/p/cases/heart-queen-%E2%80%94-iphone-17-pro-max-magsafe-case/705228.html
+                        - generic [aria-hidden]:
+                          - generic:
+                            - paragraph: Case Only
+                    - link "<p>Case Only</p> Heart Queen iPhone 17 Pro Max MagSafe Case" [ref=e1374] [cursor=pointer]:
+                      - /url: /en-us/p/cases/heart-queen-%E2%80%94-iphone-17-pro-max-magsafe-case/705228.html
+                      - generic [ref=e1375]: Heart Queen
+                      - generic [ref=e1376]: MagSafe PopCase
+                    - generic [ref=e1377]: ₹ 4,400
+                - group "1 / 30" [ref=e1381]:
+                  - generic [ref=e1383]:
+                    - generic [ref=e1384]:
+                      - button "Add to cart about Clear iPhone 17 Pro Max MagSafe Case" [ref=e1386] [cursor=pointer]:
+                        - generic [aria-hidden] [ref=e1387]: 
+                        - text: 
+                      - link [aria-hidden] [ref=e1388] [cursor=pointer]:
+                        - /url: /en-us/p/cases/shop-by-device/iphone/iphone-17-pro-max/clear-%E2%80%94-iphone-17-pro-max-magsafe-case/705907.html
+                        - generic [aria-hidden]:
+                          - generic:
+                            - paragraph: Case Only
+                    - link "<p>Case Only</p> Clear iPhone 17 Pro Max MagSafe Case" [ref=e1393] [cursor=pointer]:
+                      - /url: /en-us/p/cases/shop-by-device/iphone/iphone-17-pro-max/clear-%E2%80%94-iphone-17-pro-max-magsafe-case/705907.html
+                      - generic [ref=e1394]: Clear
+                      - generic [ref=e1395]: MagSafe PopCase
+                    - generic [ref=e1396]: ₹ 4,400
+                - group "2 / 30" [ref=e1400]:
+                  - generic [ref=e1402]:
+                    - generic [ref=e1403]:
+                      - button "Add to cart about Blue Aura MagSafe Low-Pro Grip & Stand" [ref=e1405] [cursor=pointer]:
+                        - generic [aria-hidden] [ref=e1406]: 
+                        - text: 
+                      - link [aria-hidden] [ref=e1407] [cursor=pointer]:
+                        - /url: /en-us/p/grips/blue-aura-%E2%80%94--magsafe-low-pro-grip-and-stand/809726.html
+                    - link "Blue Aura MagSafe Low-Pro Grip & Stand" [ref=e1412] [cursor=pointer]:
+                      - /url: /en-us/p/grips/blue-aura-%E2%80%94--magsafe-low-pro-grip-and-stand/809726.html
+                      - generic [ref=e1413]: Blue Aura
+                      - generic [ref=e1414]: MagSafe Low-Pro Grip & Stand
+                    - generic [ref=e1415]: ₹ 4,400
+                - group "3 / 30" [ref=e1419]:
+                  - generic [ref=e1421]:
+                    - generic [ref=e1422]:
+                      - button "Add to cart about Black MagSafe Kick-Out PopWallet+ & Stand" [ref=e1424] [cursor=pointer]:
+                        - generic [aria-hidden] [ref=e1425]: 
+                        - text: 
+                      - link [aria-hidden] [ref=e1426] [cursor=pointer]:
+                        - /url: /en-us/p/wallets/black-%E2%80%94-magsafe-kick-out-popwallet--and-stand/809345.html
+                        - generic [aria-hidden]:
+                          - generic:
+                            - paragraph: Portrait Mode
+                    - link "<p>Portrait Mode</p> Black MagSafe Kick-Out PopWallet+ & Stand" [ref=e1431] [cursor=pointer]:
+                      - /url: /en-us/p/wallets/black-%E2%80%94-magsafe-kick-out-popwallet--and-stand/809345.html
+                      - generic [ref=e1432]: Black
+                      - generic [ref=e1433]: MagSafe Kick-Out PopWallet+ & Stand
+                    - generic [ref=e1434]: ₹ 5,500
+                - group "4 / 30" [ref=e1438]:
+                  - generic [ref=e1440]:
+                    - generic [ref=e1441]:
+                      - button "Add to cart about Dragon Sage iPhone 17 Pro Max MagSafe Case" [ref=e1443] [cursor=pointer]:
+                        - generic [aria-hidden] [ref=e1444]: 
+                        - text: 
+                      - link [aria-hidden] [ref=e1445] [cursor=pointer]:
+                        - /url: /en-us/p/cases/shop-by-device/iphone/iphone-17-pro-max/dragon-sage-%E2%80%94-iphone-17-pro-max-magsafe-case/705854.html
+                        - generic [aria-hidden]:
+                          - generic:
+                            - paragraph: Case Only
+                    - link "<p>Case Only</p> Dragon Sage iPhone 17 Pro Max MagSafe Case" [ref=e1450] [cursor=pointer]:
+                      - /url: /en-us/p/cases/shop-by-device/iphone/iphone-17-pro-max/dragon-sage-%E2%80%94-iphone-17-pro-max-magsafe-case/705854.html
+                      - generic [ref=e1451]: Dragon Sage
+                      - generic [ref=e1452]: MagSafe PopCase
+                    - generic [ref=e1453]: ₹ 4,400
+                - group "5 / 30" [ref=e1457]:
+                  - generic [ref=e1459]:
+                    - generic [ref=e1460]:
+                      - button "Add to cart about Black MagSafe Kick-Out Grip & Stand" [ref=e1462] [cursor=pointer]:
+                        - generic [aria-hidden] [ref=e1463]: 
+                        - text: 
+                      - link [aria-hidden] [ref=e1464] [cursor=pointer]:
+                        - /url: /en-us/p/grips/black-%E2%80%94-magsafe-kick-out-grip-and-stand/807622.html
+                        - generic [aria-hidden]:
+                          - generic:
+                            - paragraph: Portrait Mode
+                    - link "<p>Portrait Mode</p> Black MagSafe Kick-Out Grip & Stand" [ref=e1469] [cursor=pointer]:
+                      - /url: /en-us/p/grips/black-%E2%80%94-magsafe-kick-out-grip-and-stand/807622.html
+                      - generic [ref=e1470]: Black
+                      - generic [ref=e1471]: MagSafe Kick-Out Grip & Stand
+                    - generic [ref=e1472]: ₹ 4,400
+              - button "Previous slide" [ref=e1476] [cursor=pointer]: 
+              - button "Next slide" [ref=e1477] [cursor=pointer]: 
+            - link "Shop Best Sellers" [ref=e1479] [cursor=pointer]:
+              - /url: https://www.popsockets.com/en-us/new-and-featured/best-sellers
+          - generic [ref=e1490]:
+            - heading "Meet the Low-Pro Line-Up" [level=2] [ref=e1492]
+            - generic [ref=e1494]:
+              - generic [ref=e1496]:
+                - img "Our thinnest grip yet" [ref=e1498]
+                - paragraph [ref=e1499]: Our thinnest grip yet
+              - generic [ref=e1501]:
+                - img "Stand for portrait or landscape viewing" [ref=e1503]
+                - paragraph [ref=e1504]: Portrait or landscape viewing
+              - generic [ref=e1506]:
+                - img "Case with integrated grip and stand" [ref=e1508]
+                - paragraph [ref=e1509]: Case with integrated grip and stand
+              - generic [ref=e1511]:
+                - img "10 foot drop protection" [ref=e1513]
+                - paragraph [ref=e1514]: 10 foot drop protection
+            - link "Shop Low-Pro" [ref=e1516] [cursor=pointer]:
+              - /url: https://www.popsockets.com/en-us/new-and-featured/low-pro
+          - generic [ref=e1524]:
+            - generic [ref=e1527]:
+              - heading "Our Founder & Impact" [level=2] [ref=e1529]
+              - generic [ref=e1530]:
+                - generic [ref=e1535]:
+                  - heading [level=1] [ref=e1536]:
+                    - paragraph [ref=e1537]: We go beyond just making better phone accessories. We aim to make better lives.
+                  - paragraph [ref=e1539]: David Barnett founded PopSockets with an aim to be a force for fun and good in the world. With a mission to be an Eternal Positivity Machine, we are always striving to make a positive impact on the health and happiness of people and the planet.
+                - figure [ref=e1543]
+            - list [ref=e1552]:
+              - listitem [ref=e1553]:
+                - figure "in donations of cash and product" [ref=e1555]:
+                  - generic [aria-hidden] [ref=e1557]: 4M+
+              - listitem [ref=e1559]:
+                - figure "of packaging made with recycled and FSC-certified materials" [ref=e1561]:
+                  - generic [aria-hidden] [ref=e1563]: 99%
+              - listitem [ref=e1565]:
+                - figure "seed funding for impact-driven organizations" [ref=e1567]:
+                  - generic [aria-hidden] [ref=e1569]: $1.3M
+              - listitem [ref=e1571]:
+                - figure "grips sold, for fewer dropped phones" [ref=e1573]:
+                  - generic [aria-hidden] [ref=e1575]: 290M+
+          - generic [ref=e1591]:
+            - heading "Phone Better Initiative" [level=2] [ref=e1593]
+            - generic [ref=e1594]:
+              - generic:
+                - generic:
+                  - generic:
+                    - generic:
+                      - link "Popsockets":
+                        - /url: https://www.popsockets.com/en-us/pages/phonebetter.html
+              - generic [ref=e1599]:
+                - paragraph [ref=e1601]: Using your phone every day should uplift you and make the world a little better. Explore our Phone Better initiative for giving back.
+                - link "Learn More" [ref=e1604] [cursor=pointer]:
+                  - /url: https://www.popsockets.com/en-us/pages/phonebetter.html
+        - generic [ref=e1801]:
+          - generic [ref=e1807]:
+            - heading "Get Inspired" [level=4] [ref=e1808]
+            - text: Follow
+            - link "@popsockets" [ref=e1809] [cursor=pointer]:
+              - /url: https://www.instagram.com/popsockets
+            - text: for more ideas & inspiration
+          - region "Carousel" [ref=e1816]:
+            - generic [ref=e1817]:
+              - generic "Carousel Navigation":
+                - button "Prev Arrow" [disabled]:  prev
+                - button "Next Arrow" [ref=e1818] [cursor=pointer]:  next
+              - generic [ref=e1821]:
+                - figure [ref=e1824]:
+                  - img "UGC-1" [ref=e1825]
+                - figure [ref=e1837]:
+                  - img "UGC-1" [ref=e1838]
+                - figure [ref=e1847]:
+                  - img "UGC-1" [ref=e1848]
+                - figure [ref=e1860]:
+                  - img "home-ugc-4" [ref=e1861]
+                - figure [ref=e1870]
+                - figure [ref=e1880]
+                - figure [ref=e1890]
+                - figure [ref=e1897]
+                - figure [ref=e1907]
+                - figure [ref=e1917]
+                - figure [ref=e1927]
+                - figure [ref=e1934]
+                - figure [ref=e1944]
+                - figure [ref=e1951]
+                - figure [ref=e1961]
+                - figure [ref=e1971]
+                - figure [ref=e1987]
+    - contentinfo "Footer" [ref=e1621]:
+      - generic [ref=e1622]:
+        - generic [ref=e1623]:
+          - generic [ref=e1624]:
+            - form [ref=e1627]:
+              - heading "Get PopSockets content sent to you" [level=2] [ref=e1628]
+              - generic [ref=e1630]:
+                - textbox "Email" [ref=e1631]:
+                  - /placeholder: Enter email address
+                - button "Sign up" [ref=e1632] [cursor=pointer]
+            - list [ref=e1636]:
+              - listitem [ref=e1637]:
+                - link "Facebook" [ref=e1638] [cursor=pointer]:
+                  - /url: https://www.facebook.com/PopSockets
+              - listitem [ref=e1641]:
+                - link "Instagram" [ref=e1642] [cursor=pointer]:
+                  - /url: https://www.instagram.com/popSockets
+              - listitem [ref=e1645]:
+                - link "Twitter" [ref=e1646] [cursor=pointer]:
+                  - /url: https://www.twitter.com/popSockets
+              - listitem [ref=e1649]:
+                - link "YouTube" [ref=e1650] [cursor=pointer]:
+                  - /url: https://www.youtube.com/channel/UCK177Y_V5ou08-RtJ2GXY7g
+              - listitem [ref=e1653]:
+                - link "TikTok" [ref=e1654] [cursor=pointer]:
+                  - /url: https://www.tiktok.com/@popsockets
+          - navigation "Purpose" [ref=e1657]:
+            - generic [ref=e1658]:
+              - heading "Purpose" [level=3] [ref=e1659]
+              - list [ref=e1660]:
+                - listitem [ref=e1661]:
+                  - link "Explore Our Purpose" [ref=e1662] [cursor=pointer]:
+                    - /url: https://www.popsockets.com/en-us/pages/purpose.html
+                - listitem [ref=e1663]:
+                  - link "Environmental & Social Impact" [ref=e1664] [cursor=pointer]:
+                    - /url: https://www.popsockets.com/en-us/pages/environmental-social-impact.html
+                - listitem [ref=e1665]:
+                  - link "Product Recycling" [ref=e1666] [cursor=pointer]:
+                    - /url: https://www.popsockets.com/en-us/pages/recycle.html
+                - listitem [ref=e1667]:
+                  - button "Accessibility" [ref=e1668] [cursor=pointer]
+                - listitem [ref=e1669]:
+                  - link "Animal Welfare Policy" [ref=e1670] [cursor=pointer]:
+                    - /url: https://www.popsockets.com/on/demandware.static/-/Library-Sites-AutobahnSharedLibrary/default/dwbbf18669/pdfs/Animal_Welfare_Policy.pdf
+                - listitem [ref=e1671]:
+                  - link "Supply Chain and Modern Slavery Disclosure" [ref=e1672] [cursor=pointer]:
+                    - /url: https://www.popsockets.com/on/demandware.static/-/Library-Sites-AutobahnSharedLibrary/default/dw33657c48/pdfs/Modern_Slavery_and_Supply_Chain_Transparency_Disclosure_-_Fiscal_Year_2024.pdf
+          - navigation "Customer Service" [ref=e1673]:
+            - generic [ref=e1674]:
+              - heading "Customer Service" [level=3] [ref=e1675]
+              - list [ref=e1676]:
+                - listitem [ref=e1677]:
+                  - link "Help Center" [ref=e1678] [cursor=pointer]:
+                    - /url: https://popsockets.customerdesk.io/#rp-customer-widget-home
+                - listitem [ref=e1679]:
+                  - button "Contact Us" [ref=e1680] [cursor=pointer]
+                - listitem [ref=e1681]:
+                  - link "Order Status" [ref=e1682] [cursor=pointer]:
+                    - /url: https://www.popsockets.com/on/demandware.store/Sites-AMER-Site/en_US/Order-Lookup
+                - listitem [ref=e1683]:
+                  - link "Returns" [ref=e1684] [cursor=pointer]:
+                    - /url: https://web.global-e.com/Returns/Portal/mZKC
+                - listitem [ref=e1685]:
+                  - link "Report a Fake Product" [ref=e1686] [cursor=pointer]:
+                    - /url: https://www.popsockets.com/en-us/pages/fakes-submission.html
+                - listitem [ref=e1687]:
+                  - link "Fundraising" [ref=e1688] [cursor=pointer]:
+                    - /url: https://www.popsockets.com/en-us/pages/fundraising.html
+          - navigation "About" [ref=e1689]:
+            - generic [ref=e1690]:
+              - heading "About" [level=3] [ref=e1691]
+              - list [ref=e1692]:
+                - listitem [ref=e1693]:
+                  - link "About Us" [ref=e1694] [cursor=pointer]:
+                    - /url: https://www.popsockets.com/en-us/pages/about-us.html
+                - listitem [ref=e1695]:
+                  - link "Corporate Sales" [ref=e1696] [cursor=pointer]:
+                    - /url: https://www.popsockets.com/en-us/corporate-sales
+                - listitem [ref=e1697]:
+                  - link "Jobs" [ref=e1698] [cursor=pointer]:
+                    - /url: https://jobs.lever.co/popsockets
+                - listitem [ref=e1699]:
+                  - link "Newsroom" [ref=e1700] [cursor=pointer]:
+                    - /url: https://www.popsockets.com/en-us/pages/newsroom.html
+                - listitem [ref=e1701]:
+                  - link "Blog" [ref=e1702] [cursor=pointer]:
+                    - /url: https://www.popsockets.com/en-us/pages/blog.html
+                - listitem [ref=e1703]:
+                  - link "Reseller/Distributor" [ref=e1704] [cursor=pointer]:
+                    - /url: https://www.popsockets.com/en-us/pages/reseller_distributor.html
+        - generic [ref=e1706]:
+          - generic:
+            - paragraph
+        - generic [ref=e1708]:
+          - generic [ref=e1709]:
+            - button "India" [ref=e1710] [cursor=pointer]
+            - generic [ref=e1712]: "|"
+          - generic [ref=e1714]:
+            - link "Terms & Conditions" [ref=e1715] [cursor=pointer]:
+              - /url: https://www.popsockets.com/en-us/pages/terms-and-conditions.html
+            - generic [ref=e1716]: "|"
+            - link "Policies" [ref=e1717] [cursor=pointer]:
+              - /url: https://www.popsockets.com/en-us/pages/policies-hub.html
+            - generic [ref=e1718]: "|"
+            - link "Intellectual Property" [ref=e1719] [cursor=pointer]:
+              - /url: https://www.popsockets.com/en-us/pages/intellectual-properties-hub.html
+            - generic [ref=e1720]: "|"
+            - link "Website Accessibility" [ref=e1721] [cursor=pointer]:
+              - /url: https://www.popsockets.com/en-us/pages/terms-and-conditions.html#website-accessibility
+    - text: 
+  - generic:      
+  - text: 
+  - button [ref=e1745] [cursor=pointer]:
+    - img "PopSockets" [ref=e1746]
+  - region "Cookie banner" [ref=e1747]:
+    - dialog "Privacy" [ref=e1748]:
+      - button "Cookies" [ref=e1750] [cursor=pointer]:
+        - img "Company Logo" [ref=e1751]
+      - generic [ref=e1752]:
+        - generic [ref=e1754]:
+          - generic [ref=e1756]:
+            - text: Hello! We use cookies on this website to help operate our site, for analytical purposes and for personalised marketing. By clicking “Accept”, you agree to our privacy and cookie policies. For more information on how we use cookies and your cookie options, click on more information about
+            - link "More information about your privacy, opens in a new tab" [ref=e1757] [cursor=pointer]:
+              - /url: https://www.popsockets.com/en-us/pages/cookie-policy.html
+              - text: Cookie Policy
+          - generic [ref=e1759]:
+            - button "Accept" [ref=e1761] [cursor=pointer]
+            - button "Cookies Settings" [ref=e1763] [cursor=pointer]
+        - button "Close" [ref=e1765] [cursor=pointer]
+  - region "Live chat" [ref=e1766]

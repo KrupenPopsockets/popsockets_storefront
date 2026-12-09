@@ -1,0 +1,46 @@
+{
+  "simple_product": [
+    {
+      "id": "807350",
+      "name": "White — MagSafe PowerPack 10,000 mAh",
+      "url": "/p/power/white-%E2%80%94-magsafe-powerpack-10000-mah/807350.html"
+    }
+  ],
+  "variation_product": [
+    {
+      "id": "807622",
+      "name": "Black — MagSafe Kick-Out Grip & Stand",
+      "url": "/p/grips/black-%E2%80%94-magsafe-kick-out-grip-and-stand/807622.html"
+    }
+  ],
+  "bulk_order": [
+    {
+      "id": "807350",
+      "name": "White — MagSafe PowerPack 10,000 mAh"
+    },
+    {
+      "id": "807622",
+      "name": "Black — MagSafe Kick-Out Grip & Stand"
+    },
+    {
+      "id": "806828",
+      "name": "Black — MagSafe PopGrip"
+    },
+    {
+      "id": "809784",
+      "name": "Proper Bow — MagSafe PopGrip"
+    },
+    {
+      "id": "712774",
+      "name": "The Flirt — MagSafe PopGrip"
+    },
+    {
+      "id": "116764",
+      "name": "PopOut Ring Pop — MagSafe PopGrip"
+    },
+    {
+      "id": "809536",
+      "name": "Unsalty —  MagSafe PopGrip"
+    }
+  ]
+}

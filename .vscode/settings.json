@@ -1,0 +1,11 @@
+{
+  "playwright.env": {
+    "PROJECTNAME": "popsockets",
+    "ENVIRONMENT": "development"
+  },
+  "playwright.reuseBrowser": false,
+  "playwright.showTrace": false,
+  "editor.formatOnSave": true,
+  "editor.defaultFormatter": "esbenp.prettier-vscode",
+  "typescript.tsdk": "node_modules/typescript/lib"
+}

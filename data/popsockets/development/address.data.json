@@ -1,0 +1,44 @@
+{
+  "valid": [
+    {
+      "firstName": "Test",
+      "lastName": "Guest",
+      "address1": "5757 Central Ave",
+      "address2": "",
+      "city": "Boulder",
+      "state": "CO",
+      "postalCode": "80301",
+      "country": "US",
+      "countryCode": "us",
+      "phone": "3035551234"
+    }
+  ],
+  "billing": [
+    {
+      "firstName": "Billing",
+      "lastName": "Tester",
+      "address1": "1777 Broadway",
+      "address2": "",
+      "city": "Boulder",
+      "state": "CO",
+      "postalCode": "80302",
+      "country": "US",
+      "countryCode": "us",
+      "phone": "3035559876"
+    }
+  ],
+  "invalid": [
+    {
+      "firstName": "Invalid",
+      "lastName": "Zip",
+      "address1": "1 Nowhere Rd",
+      "address2": "",
+      "city": "Boulder",
+      "state": "CO",
+      "postalCode": "00000",
+      "country": "US",
+      "countryCode": "us",
+      "phone": "123"
+    }
+  ]
+}

@@ -1,0 +1,10 @@
+{
+  "valid": [
+    {
+      "email": "qa.user@example.com",
+      "password": "<password>",
+      "firstName": "Test",
+      "lastName": "User"
+    }
+  ]
+}

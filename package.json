@@ -1,0 +1,45 @@
+{
+  "name": "popsockets_storefront",
+  "version": "1.0.0",
+  "description": "PopSockets storefront web automation (Playwright)",
+  "main": "index.js",
+  "scripts": {
+    "test": "playwright test",
+    "test:guest": "playwright test --grep @guestuser",
+    "test:api": "playwright test --project=API --grep-invert \"@ordersync|@bulkorder\"",
+    "test:headed": "HEADLESS=false playwright test",
+    "report": "playwright show-report",
+    "typecheck": "tsc --noEmit",
+    "lint": "eslint src tests",
+    "format": "prettier --write \"src/**/*.ts\" \"tests/**/*.ts\" \"data/**/*.json\"",
+    "test:registered": "playwright test --grep @registereduser",
+    "test:ordersync": "playwright test --project=API --grep @ordersync",
+    "test:cancel": "playwright test --project=API --grep @cancelorder",
+    "test:partialcancel": "playwright test --project=API --grep @partialcancel",
+    "test:fulfillment": "playwright test --project=API --grep @fulfillment",
+    "test:refund": "playwright test --project=API --grep @refund",
+    "test:fullrefund": "playwright test --project=API --grep @fullrefund",
+    "test:partialrefund": "playwright test --project=API --grep @partialrefund",
+    "test:registeredrefund": "playwright test tests/api/RegisteredUserPartialRefundApi.spec.ts --project=API",
+    "test:bulkorder": "playwright test --project=API --grep @bulkorder --workers=7"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs",
+  "devDependencies": {
+    "@eslint/js": "^10.0.1",
+    "@playwright/test": "^1.64.0",
+    "@types/node": "^26.6.5",
+    "dotenv": "^18.0.9",
+    "eslint": "^10.14.0",
+    "prettier": "^3.9.10",
+    "typescript": "~5.9.3",
+    "typescript-eslint": "^8.72.1"
+  },
+  "dependencies": {
+    "env": "^0.0.2",
+    "popsocket_base": "github:KrupenPopsockets/popsockets_base#v1.0.3",
+    "show-report": "^0.0.4"
+  }
+}
