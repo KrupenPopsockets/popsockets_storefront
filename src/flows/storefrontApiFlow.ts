@@ -317,7 +317,7 @@ export class StorefrontApiFlow {
 
   private setShippingAddressData(address: ApiAddress) {
     this.testObject.shippingAddressObject = toAddressObject(address);
-    this.testObject.isBillingSameAsShipping = true;
+      this.testObject.isBillingSameAsShipping = true;
   }
 
   private setBillingAddressData(address: ApiAddress, sameAsShipping: boolean) {

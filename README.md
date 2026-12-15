@@ -23,6 +23,8 @@ npm run test:ordersync                    # check placed orders in SFCC, OMS and
 ORDER_NUMBER=00012345 npm run test:ordersync   # check specific orders (comma-separated)
 npm run test:cancel                       # place an order, then cancel it in the OMS (full + partial)
 npm run test:partialcancel                # two products, cancel one line in the OMS
+npm run test:cancelthenship               # three products, cancel one line, ship the other two
+npm run test:cancelshiprefund             # three products, cancel one line, ship two, refund one shipped line
 npm run test:fulfillment                  # place an order (Amex), fulfil it in the OMS, check OMS and SFCC
 npm run test:registeredrefund             # registered: place, fulfil, partial refund
 npm run test:refund                       # full + partial refund: place, fulfil, refund, check OMS and SFCC

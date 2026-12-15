@@ -6,7 +6,7 @@ import { SfccJobApiClient } from '../api/sfcc/sfccJobApiClient';
 import { SfccJobExecution } from '../api/sfcc/sfccJobTypes';
 import { SfccSettings } from '../api/sfcc/sfccConfig';
 import { SfccAddress, SfccOrder } from '../api/sfcc/sfccOrderTypes';
-import { OmsRefundRequest } from '../api/oms/omsOrderTypes';
+import { OmsLineCancelRequest, OmsRefundRequest } from '../api/oms/omsOrderTypes';
 import { ComparisonTable } from '../utils/comparisonTable';
 import { PlacedAddress, PlacedOrder, PlacedOrderLedger } from '../utils/placedOrderLedger';
 import { annotate, attachJson, SYNC_POLL_INTERVALS } from '../utils/reportUtils';
@@ -193,10 +193,16 @@ export class SfccOrderFlow {
    * up to `SFCC_FULFILLMENT_TIMEOUT_MS` (5 min), until `shippingStatus` is `shipped` (the OMS sends
    * the shipment back to SFCC on a delay). The result goes in an "SFCC order <no> - fulfillment"
    * table: shipping status checked; order status, export status and each shipment's status and
-   * tracking number as info.
+   * tracking number as info. With `options.cancelled` (after a partial cancel) each product line's
+   * `externalLineItemStatus` is added as info, the cancelled ones marked.
    * @param orderNo - SFCC order number; defaults to the order this test placed
+   * @param options.cancelled - what `omsOrderFlow.cancelLineItemsInOms` returned
    */
-  async verifyOrderFulfilledInSfcc(orderNo?: string) {
+  async verifyOrderFulfilledInSfcc(
+    orderNo?: string,
+    options: { cancelled?: OmsLineCancelRequest } = {},
+  ) {
+    const cancelledSkus = new Set(options.cancelled?.skus ?? []);
     const name = orderNo ?? PlacedOrderLedger.fromTestObject(this.testObject).orderNo;
     await test.step(`SFCC - Verify order ${name} is shipped`, async () => {
       this.assertConfigured();
@@ -236,6 +242,16 @@ export class SfccOrderFlow {
           const area = `Shipment ${shipment.shipmentId ?? ''}`.trim();
           table.info(area, 'Shipping status', shipment.shippingStatus);
           table.info(area, 'Tracking number', shipment.trackingNumber);
+        }
+        if (cancelledSkus.size) {
+          for (const item of order.productItems ?? []) {
+            const tag = cancelledSkus.has(item.productId) ? ' (cancelled in OMS)' : '';
+            table.info(
+              `Item ${item.productId}${tag}`,
+              'externalLineItemStatus',
+              item.externalLineItemStatus,
+            );
+          }
         }
       } finally {
         await table.attach(`SFCC order ${name} - fulfillment`);

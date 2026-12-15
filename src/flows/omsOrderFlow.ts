@@ -16,7 +16,7 @@ import { ComparisonTable } from '../utils/comparisonTable';
 import { PlacedAddress, PlacedOrder, PlacedOrderLedger } from '../utils/placedOrderLedger';
 import { TestObject } from '../dataObjects/testObject';
 import { annotate, attachJson } from '../utils/reportUtils';
-import { Constants } from 'popsocket_base';
+import { Constants, RandomUtils } from 'popsocket_base';
 
 /** "Sync Missing Order" status once the OMS has the order (the first call answers `SYNCING`). */
 const SYNC_STATUS_DONE = 'ALREADY_EXISTS';
@@ -183,41 +183,62 @@ export class OmsOrderFlow {
   }
 
   /**
-   * Partial cancel (OMS "cancel_line_items"): cancels only the first paid line, with
-   * `line_items` = [its OMS line item id], as the refund action takes them. The order needs
-   * another paid line left over, so the partial cancel spec orders two products. Without a
-   * usable `line_items` the OMS cancels the whole order, which `verifyLineItemsCancelledInOms`
-   * then reports. It first waits for "platform order acknowledged": sent earlier, the OMS
-   * answers "Failed to cancel line item(s): … (cancelled)" and cancels nothing. Like "cancel_order" it may answer with a GraphQL timeout while it works; it
-   * is then called once more after `OMS_CANCEL_RETRY_WAIT_MS` (3 s). Skipped on production.
+   * Partial cancel (OMS "cancel_line_items"): cancels `count` (default 1) paid lines picked at
+   * random (`RandomUtils.randomChoice`), in one call with `line_items` = their OMS line item ids,
+   * as the refund action takes them. At least one paid line must be left over, so the order needs
+   * more paid lines than `count`. Without a usable `line_items` the OMS cancels the whole order,
+   * which `verifyLineItemsCancelledInOms` then reports. It first waits for "platform order
+   * acknowledged": sent earlier, the OMS answers "Failed to cancel line item(s): … (cancelled)" and
+   * cancels nothing. Like "cancel_order" it may answer with a GraphQL timeout while it works; it
+   * is then called once more after `OMS_CANCEL_RETRY_WAIT_MS` (3 s). If that one times out too,
+   * the step passes with an annotation and `verifyLineItemsCancelledInOms` checks the result
+   * (the OMS finishes the cancel in the background). Free lines (price fully discounted) are never
+   * picked. Skipped on production.
    * @param orderNo - SFCC order number; defaults to the order this test placed
-   * @returns what was cancelled, for `verifyLineItemsCancelledInOms`
+   * @param options.count - how many paid lines to cancel (default 1)
+   * @returns what was cancelled, for `verifyLineItemsCancelledInOms` / `verifyOrderFulfilledInOms`
    */
-  async cancelLineItemsInOms(orderNo?: string): Promise<OmsLineCancelRequest | undefined> {
+  async cancelLineItemsInOms(
+    orderNo?: string,
+    options: { count?: number } = {},
+  ): Promise<OmsLineCancelRequest | undefined> {
     const name = orderNo ?? PlacedOrderLedger.fromTestObject(this.testObject).orderNo;
-    return test.step(`OMS - Partial cancel of order ${name}`, async () => {
+    const count = options.count ?? 1;
+    return test.step(`OMS - Partial cancel of ${count} line(s) of order ${name}`, async () => {
       if (!this.canChangeOrder('partial cancel')) return undefined;
       const omsOrder = await this.getOrder(name);
       const omsId = this.omsOrderId ?? Number(omsOrder.id);
       const lines = (omsOrder.lineItems ?? []).filter(
         (line) => (line.quantity ?? 0) > 0 && !CANCELLED.test(line.status ?? ''),
       );
-      const paid = lines.filter((line) => (line.price ?? 0) > 0);
+      const paid = lines.filter(isPaidLine);
       expect(
         paid.length,
-        `OMS order ${name} has a paid line to cancel and another paid line to keep`,
-      ).toBeGreaterThan(1);
-      const line = paid[0];
+        `OMS order ${name} has ${count} paid line(s) to cancel and another paid line to keep`,
+      ).toBeGreaterThan(count);
+      // Random paid lines, so runs cover different products; the chosen lines are annotated so
+      // a failure can be traced to them.
+      const chosen = pickRandom(paid, count);
+      annotate(
+        'OMS partial cancel lines',
+        chosen
+          .map(
+            (line) =>
+              `${line.sku ?? ''} (line ${paid.indexOf(line) + 1} of ${paid.length} paid, OMS line id ${line.id})`,
+          )
+          .join('; '),
+      );
       const cancel: OmsLineCancelRequest = {
-        lineItemIds: [String(line.id)],
-        skus: [line.sku ?? ''],
+        lineItemIds: chosen.map((line) => String(line.id)),
+        skus: chosen.map((line) => line.sku ?? ''),
       };
-      const args = { line_items: [Number(line.id)] };
+      const args = { line_items: chosen.map((line) => Number(line.id)) };
+      const skuList = cancel.skus.join(', ');
       // Sent before the OMS has acknowledged the order in SFCC, it fails with "Failed to cancel
       // line item(s)"; once acknowledged it goes through.
       await this.waitForPlatformAcknowledgement(name);
 
-      await test.step(`OMS - cancel_line_items order ${name} (OMS id ${omsId}) - line ${line.sku}`, async () => {
+      await test.step(`OMS - cancel_line_items order ${name} (OMS id ${omsId}) - line(s) ${skuList}`, async () => {
         const tries: { at: string; result?: OmsOrderActionResult; error?: string }[] = [];
         const call = async () => {
           try {
@@ -240,14 +261,24 @@ export class OmsOrderFlow {
           result = await call();
         }
         await attachJson(`OMS cancel_line_items ${name}`, { arguments: args, tries });
+        const lastError = tries[tries.length - 1]?.error;
+        if (lastError && GRAPHQL_TIMEOUT.test(lastError)) {
+          // Both answers were late, but the OMS still cancels the lines (seen on staging within
+          // seconds); verifyLineItemsCancelledInOms polls for the result.
+          annotate(
+            'OMS cancel_line_items',
+            `${name}: line(s) ${skuList} - OMS response timed out; the next step checks the cancel`,
+          );
+          return;
+        }
         expect(
-          tries[tries.length - 1]?.error,
+          lastError,
           `cancel_line_items order ${name} answers without a GraphQL error`,
         ).toBeUndefined();
         expectSuccess(result, `cancel_line_items order ${name} (OMS id ${omsId})`);
         annotate(
           'OMS cancel_line_items',
-          `${name}: line ${line.sku} (id ${line.id}) - ${result?.message ?? 'ok'}`,
+          `${name}: line(s) ${skuList} (ids ${cancel.lineItemIds.join(', ')}) - ${result?.message ?? 'ok'}`,
         );
       });
       return cancel;
@@ -298,7 +329,7 @@ export class OmsOrderFlow {
           const area = `Item ${line.sku} (id ${line.id})`;
           if (cancelled.has(String(line.id))) {
             table.satisfies(area, 'status', line.status, 'cancelled', isCancelledLine(line));
-          } else if ((line.price ?? 0) > 0) {
+          } else if (isPaidLine(line)) {
             table.satisfies(area, 'status', line.status, 'not cancelled', !isCancelledLine(line));
           } else {
             table.info(area, 'status', line.status);
@@ -329,9 +360,10 @@ export class OmsOrderFlow {
   }
 
   /**
-   * Ships the whole order in the OMS (Postman "manual_fulfillment"): `performOrderAction` with the
+   * Ships the order in the OMS (Postman "manual_fulfillment"): `performOrderAction` with the
    * OMS order id and the tracking details (`OMS_FULFILLMENT_TRACKING_*`), `nav_buffer_id`, today as
-   * `ship_date` and `line_item_qty` = OMS line item `id` → quantity, for every line. Must return
+   * `ship_date` and `line_item_qty` = OMS line item `id` → quantity, for every line that is not
+   * cancelled (after a partial cancel only the remaining lines ship). Must return
    * `success: true`. Skipped on production.
    * @param orderNo - SFCC order number; defaults to the order this test placed
    */
@@ -345,8 +377,17 @@ export class OmsOrderFlow {
       }
       const omsOrder = await this.getOrder(name);
       const omsId = this.omsOrderId ?? Number(omsOrder.id);
-      const lines = (omsOrder.lineItems ?? []).filter((line) => (line.quantity ?? 0) > 0);
+      const lines = shippableLines(omsOrder);
       expect(lines.length, `OMS order ${name} has line items to fulfill`).toBeGreaterThan(0);
+      const cancelledLines = (omsOrder.lineItems ?? []).filter((line) =>
+        CANCELLED.test(line.status ?? ''),
+      );
+      if (cancelledLines.length) {
+        annotate(
+          'OMS fulfillment lines',
+          `${name}: ships ${lines.map((line) => line.sku).join(', ')}; leaves out cancelled ${cancelledLines.map((line) => line.sku).join(', ')}`,
+        );
+      }
       const args = {
         tracking_number: OmsSettings.fulfillmentTrackingNumber,
         tracking_company: OmsSettings.fulfillmentTrackingCompany,
@@ -409,8 +450,15 @@ export class OmsOrderFlow {
    * `OMS_FULFILLMENT_TIMEOUT_MS` (60 s), until the OMS shows the order fulfilled
    * (`orderStatus.fulfilled` = true, `platformFulfillmentStatus` shipped/fulfilled, or every line
    * fulfilled). The result goes in an "OMS order <no> - fulfillment" table.
+   * After a partial cancel, pass `options.cancelled` (what `cancelLineItemsInOms` returned): those
+   * lines must still be cancelled, every other line shipped, and the order status may mention the
+   * cancel but not a failure.
    */
-  async verifyOrderFulfilledInOms(orderNo?: string) {
+  async verifyOrderFulfilledInOms(
+    orderNo?: string,
+    options: { cancelled?: OmsLineCancelRequest } = {},
+  ) {
+    const cancelledIds = new Set(options.cancelled?.lineItemIds ?? []);
     const name = orderNo ?? PlacedOrderLedger.fromTestObject(this.testObject).orderNo;
     await test.step(`OMS - Verify order ${name} is fulfilled`, async () => {
       if (!this.isConfigured) {
@@ -450,17 +498,57 @@ export class OmsOrderFlow {
           'fulfilled = true or status shipped/fulfilled',
           isFulfilled(order),
         );
-        table.satisfies(
-          'Fulfillment',
-          'orderStatus.status',
-          order.orderStatus?.status,
-          'not cancelled / failed',
-          !/cancel|fail/i.test(order.orderStatus?.status ?? ''),
-        );
-        for (const line of (order.lineItems ?? []).filter((item) => (item.quantity ?? 0) > 0)) {
+        if (cancelledIds.size) {
+          table.satisfies(
+            'Fulfillment',
+            'orderStatus.status',
+            order.orderStatus?.status,
+            'not failed (some lines cancelled)',
+            !/fail/i.test(order.orderStatus?.status ?? ''),
+          );
+          table.satisfies(
+            'Fulfillment',
+            'orderStatus.cancelled',
+            order.orderStatus?.cancelled,
+            'not true (only some lines cancelled)',
+            order.orderStatus?.cancelled !== true,
+          );
+        } else {
+          table.satisfies(
+            'Fulfillment',
+            'orderStatus.status',
+            order.orderStatus?.status,
+            'not cancelled / failed',
+            !/cancel|fail/i.test(order.orderStatus?.status ?? ''),
+          );
+        }
+        for (const line of order.lineItems ?? []) {
+          if (cancelledIds.has(String(line.id))) {
+            const area = `Item ${line.sku} (cancelled)`;
+            table.satisfies(
+              area,
+              'status',
+              line.status,
+              'cancelled (not shipped)',
+              CANCELLED.test(line.status ?? ''),
+            );
+            table.info(area, 'fulfillableQuantity', line.fulfillableQuantity);
+            continue;
+          }
+          if ((line.quantity ?? 0) <= 0) continue;
           const area = `Item ${line.sku}`;
           table.equals(area, 'fulfillableQuantity', line.fulfillableQuantity ?? 0, 0);
-          table.info(area, 'status', line.status);
+          if (cancelledIds.size) {
+            table.satisfies(
+              area,
+              'status',
+              line.status,
+              'not cancelled',
+              !CANCELLED.test(line.status ?? ''),
+            );
+          } else {
+            table.info(area, 'status', line.status);
+          }
         }
         table.info('Fulfillment', 'OMS id', order.id);
         table.info('Fulfillment', 'orderStatus.fulfilled', order.orderStatus?.fulfilled);
@@ -506,7 +594,8 @@ export class OmsOrderFlow {
   /**
    * Partial refund (OMS "refund_line_items", PDF case 2): only the first paid line item, for its
    * full quantity (the OMS has no partial quantity), and `refund_shipping: false`. The order
-   * needs another line left over, so the partial spec orders two products. Skipped on production.
+   * needs another line left over, so the partial spec orders two products. Cancelled lines are
+   * left out, so after a partial cancel only a shipped line is refunded. Skipped on production.
    * @param orderNo - SFCC order number; defaults to the order this test placed
    * @returns what was refunded, for `verifyOrderRefundedInOms` / `verifyOrderRefundedInSfcc`
    */
@@ -515,7 +604,7 @@ export class OmsOrderFlow {
     return test.step(`OMS - Partial refund of order ${name}`, async () => {
       if (!this.canChangeOrder('refund')) return undefined;
       const lines = refundableLines(await this.getOrder(name));
-      const paid = lines.filter((line) => (line.price ?? 0) > 0);
+      const paid = lines.filter(isPaidLine);
       expect(
         paid.length,
         `OMS order ${name} has a paid line to refund and another line to keep`,
@@ -578,6 +667,9 @@ export class OmsOrderFlow {
           const area = `Item ${line.sku} (id ${line.id})`;
           if (refunded.has(String(line.id))) {
             table.satisfies(area, 'status', line.status, 'refunded', isRefundedLine(line));
+          } else if (CANCELLED.test(line.status ?? '')) {
+            // Cancelled before shipping (partial cancel): nothing to refund.
+            table.info(`${area} (cancelled)`, 'status', line.status);
           } else if ((line.quantity ?? 0) > 0) {
             table.satisfies(area, 'status', line.status, 'not refunded', !isRefundedLine(line));
           }
@@ -1053,7 +1145,7 @@ export class OmsOrderFlow {
       // The ledger has no bonus items, so free lines are only flagged when comparing with SFCC.
       const extra = lines
         .filter((line) => !expectedSkus.has(line.sku))
-        .filter((line) => expected.source === 'SFCC' || (line.price ?? 0) > 0)
+        .filter((line) => expected.source === 'SFCC' || isPaidLine(line))
         .map((line) => line.sku);
       table.satisfies(
         'Line items',
@@ -1212,14 +1304,47 @@ function isFulfilled(omsOrder: OmsOrder | null): boolean {
   if (!omsOrder) return false;
   if (omsOrder.orderStatus?.fulfilled === true) return true;
   if (/^(shipped|fulfilled)$/i.test(omsOrder.platformFulfillmentStatus ?? '')) return true;
-  const lines = (omsOrder.lineItems ?? []).filter((line) => (line.quantity ?? 0) > 0);
+  const lines = shippableLines(omsOrder);
   return lines.length > 0 && lines.every((line) => (line.fulfillableQuantity ?? 1) === 0);
 }
 
-/** Lines that can be refunded: ordered (quantity > 0) and not refunded already. */
+/**
+ * A line the shopper pays for. Free items (the "Mystery Adhesive PopGrip" bonus, gift-with-purchase
+ * items) carry a price in the OMS with an equal `totalDiscount`, so the price alone is not enough.
+ */
+function isPaidLine(line: OmsLineItem): boolean {
+  return (line.price ?? 0) * (line.quantity ?? 0) - (line.totalDiscount ?? 0) > 0;
+}
+
+/** Lines to ship: ordered (quantity > 0) and not cancelled (a partial cancel leaves those out). */
+function shippableLines(omsOrder: OmsOrder): OmsLineItem[] {
+  return (omsOrder.lineItems ?? []).filter(
+    (line) => (line.quantity ?? 0) > 0 && !CANCELLED.test(line.status ?? ''),
+  );
+}
+
+/** `count` different items from `list`, each picked with `RandomUtils.randomChoice`. */
+function pickRandom<T>(list: T[], count: number): T[] {
+  const left = [...list];
+  const picked: T[] = [];
+  while (picked.length < count && left.length) {
+    const item = RandomUtils.randomChoice(left);
+    picked.push(item);
+    left.splice(left.indexOf(item), 1);
+  }
+  return picked;
+}
+
+/**
+ * Lines that can be refunded: ordered (quantity > 0), not refunded already and not cancelled (a
+ * line cancelled before shipping was never charged or shipped, so there is nothing to refund).
+ */
 function refundableLines(omsOrder: OmsOrder): OmsLineItem[] {
   return (omsOrder.lineItems ?? []).filter(
-    (line) => (line.quantity ?? 0) > 0 && !REFUNDED.test(line.status ?? ''),
+    (line) =>
+      (line.quantity ?? 0) > 0 &&
+      !REFUNDED.test(line.status ?? '') &&
+      !CANCELLED.test(line.status ?? ''),
   );
 }
 
