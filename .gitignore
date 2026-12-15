@@ -12,3 +12,5 @@ coverage/
 .github/
 .playwright-mcp/
 .vscode/
+graphify/
+graphify-out/

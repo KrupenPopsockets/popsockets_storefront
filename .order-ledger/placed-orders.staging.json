@@ -4526,5 +4526,1942 @@
       "cardType": "mastercard",
       "lastDigits": "1111"
     }
+  },
+  {
+    "orderNo": "STG_PSA0166341",
+    "environment": "staging",
+    "placedAt": "2026-12-09T20:02:13.988Z",
+    "email": "mozelle.fahey@gmail.com",
+    "currency": "USD",
+    "products": [
+      {
+        "pid": "807350",
+        "name": "White — MagSafe PowerPack",
+        "quantity": 1,
+        "unitPrice": 40
+      },
+      {
+        "pid": "807622",
+        "name": "Black — MagSafe Kick-Out Grip & Stand",
+        "quantity": 1,
+        "unitPrice": 40
+      },
+      {
+        "pid": "712774",
+        "name": "The Flirt — MagSafe PopGrip",
+        "quantity": 1,
+        "unitPrice": 15
+      }
+    ],
+    "shippingAddress": {
+      "firstName": "Mozelle",
+      "lastName": "Fahey",
+      "address1": "5757 Central Ave",
+      "city": "Boulder",
+      "stateCode": "CO",
+      "postalCode": "80301",
+      "countryCode": "US"
+    },
+    "billingAddress": {
+      "firstName": "Mozelle",
+      "lastName": "Fahey",
+      "address1": "5757 Central Ave",
+      "city": "Boulder",
+      "stateCode": "CO",
+      "postalCode": "80301",
+      "countryCode": "US"
+    },
+    "billingSameAsShipping": true,
+    "shippingMethodId": "GC_Parcel",
+    "totals": {
+      "subTotal": 95,
+      "orderDiscount": 0,
+      "shippingCost": 5,
+      "shippingDiscount": 5,
+      "tax": 9.06,
+      "grandTotal": 104.06
+    },
+    "payment": {
+      "cardType": "amex",
+      "lastDigits": "0002"
+    }
+  },
+  {
+    "orderNo": "STG_PSA0166342",
+    "environment": "staging",
+    "placedAt": "2026-12-09T20:18:23.164Z",
+    "email": "amber.legros@gmail.com",
+    "currency": "USD",
+    "products": [
+      {
+        "pid": "807350",
+        "name": "White — MagSafe PowerPack",
+        "quantity": 1,
+        "unitPrice": 40
+      },
+      {
+        "pid": "807622",
+        "name": "Black — MagSafe Kick-Out Grip & Stand",
+        "quantity": 1,
+        "unitPrice": 40
+      },
+      {
+        "pid": "806828",
+        "name": "Black — MagSafe PopGrip",
+        "quantity": 1,
+        "unitPrice": 30
+      },
+      {
+        "pid": "809784",
+        "name": "Proper Bow — MagSafe PopGrip",
+        "quantity": 1,
+        "unitPrice": 35
+      }
+    ],
+    "shippingAddress": {
+      "firstName": "Amber",
+      "lastName": "Legros",
+      "address1": "5757 Central Ave",
+      "city": "Boulder",
+      "stateCode": "CO",
+      "postalCode": "80301",
+      "countryCode": "US"
+    },
+    "billingAddress": {
+      "firstName": "Amber",
+      "lastName": "Legros",
+      "address1": "5757 Central Ave",
+      "city": "Boulder",
+      "stateCode": "CO",
+      "postalCode": "80301",
+      "countryCode": "US"
+    },
+    "billingSameAsShipping": true,
+    "shippingMethodId": "GC_Parcel",
+    "totals": {
+      "subTotal": 145,
+      "orderDiscount": 0,
+      "shippingCost": 5,
+      "shippingDiscount": 5,
+      "tax": 13.65,
+      "grandTotal": 158.65
+    },
+    "payment": {
+      "cardType": "amex",
+      "lastDigits": "0002"
+    }
+  },
+  {
+    "orderNo": "STG_PSA0166449",
+    "environment": "staging",
+    "placedAt": "2026-12-10T06:20:21.596Z",
+    "email": "hertha.marvin@gmail.com",
+    "currency": "USD",
+    "products": [
+      {
+        "pid": "807350",
+        "name": "White — MagSafe PowerPack",
+        "quantity": 1,
+        "unitPrice": 40
+      }
+    ],
+    "shippingAddress": {
+      "firstName": "Hertha",
+      "lastName": "Marvin",
+      "address1": "5757 Central Ave",
+      "city": "Boulder",
+      "stateCode": "CO",
+      "postalCode": "80301",
+      "countryCode": "US"
+    },
+    "billingAddress": {
+      "firstName": "Hertha",
+      "lastName": "Marvin",
+      "address1": "5757 Central Ave",
+      "city": "Boulder",
+      "stateCode": "CO",
+      "postalCode": "80301",
+      "countryCode": "US"
+    },
+    "billingSameAsShipping": true,
+    "shippingMethodId": "GC_Parcel",
+    "totals": {
+      "subTotal": 40,
+      "orderDiscount": 0,
+      "shippingCost": 5,
+      "shippingDiscount": 0,
+      "tax": 4.46,
+      "grandTotal": 49.46
+    },
+    "payment": {
+      "cardType": "mastercard",
+      "lastDigits": "1111"
+    }
+  },
+  {
+    "orderNo": "STG_PSA0166450",
+    "environment": "staging",
+    "placedAt": "2026-12-10T06:20:24.048Z",
+    "email": "alexis.gleichnerquitzon@gmail.com",
+    "currency": "USD",
+    "products": [
+      {
+        "pid": "807350",
+        "name": "White — MagSafe PowerPack",
+        "quantity": 1,
+        "unitPrice": 40
+      }
+    ],
+    "shippingAddress": {
+      "firstName": "Alexis",
+      "lastName": "GleichnerQuitzon",
+      "address1": "5757 Central Ave",
+      "city": "Boulder",
+      "stateCode": "CO",
+      "postalCode": "80301",
+      "countryCode": "US"
+    },
+    "billingAddress": {
+      "firstName": "Alexis",
+      "lastName": "GleichnerQuitzon",
+      "address1": "5757 Central Ave",
+      "city": "Boulder",
+      "stateCode": "CO",
+      "postalCode": "80301",
+      "countryCode": "US"
+    },
+    "billingSameAsShipping": true,
+    "shippingMethodId": "GC_Parcel",
+    "totals": {
+      "subTotal": 40,
+      "orderDiscount": 0,
+      "shippingCost": 5,
+      "shippingDiscount": 0,
+      "tax": 4.46,
+      "grandTotal": 49.46
+    },
+    "payment": {
+      "cardType": "mastercard",
+      "lastDigits": "1111"
+    }
+  },
+  {
+    "orderNo": "STG_PSA0166451",
+    "environment": "staging",
+    "placedAt": "2026-12-10T06:21:20.870Z",
+    "email": "amie.torp@gmail.com",
+    "currency": "USD",
+    "products": [
+      {
+        "pid": "807350",
+        "name": "White — MagSafe PowerPack",
+        "quantity": 1,
+        "unitPrice": 40
+      }
+    ],
+    "shippingAddress": {
+      "firstName": "Amie",
+      "lastName": "Torp",
+      "address1": "5757 Central Ave",
+      "city": "Boulder",
+      "stateCode": "CO",
+      "postalCode": "80301",
+      "countryCode": "US"
+    },
+    "billingAddress": {
+      "firstName": "Amie",
+      "lastName": "Torp",
+      "address1": "5757 Central Ave",
+      "city": "Boulder",
+      "stateCode": "CO",
+      "postalCode": "80301",
+      "countryCode": "US"
+    },
+    "billingSameAsShipping": true,
+    "shippingMethodId": "GC_Parcel",
+    "totals": {
+      "subTotal": 40,
+      "orderDiscount": 0,
+      "shippingCost": 5,
+      "shippingDiscount": 0,
+      "tax": 4.46,
+      "grandTotal": 49.46
+    },
+    "payment": {
+      "cardType": "amex",
+      "lastDigits": "0002"
+    }
+  },
+  {
+    "orderNo": "STG_PSA0166452",
+    "environment": "staging",
+    "placedAt": "2026-12-10T06:21:21.794Z",
+    "email": "taylor.schiller@gmail.com",
+    "currency": "USD",
+    "products": [
+      {
+        "pid": "807350",
+        "name": "White — MagSafe PowerPack",
+        "quantity": 1,
+        "unitPrice": 40
+      }
+    ],
+    "shippingAddress": {
+      "firstName": "Taylor",
+      "lastName": "Schiller",
+      "address1": "5757 Central Ave",
+      "city": "Boulder",
+      "stateCode": "CO",
+      "postalCode": "80301",
+      "countryCode": "US"
+    },
+    "billingAddress": {
+      "firstName": "Taylor",
+      "lastName": "Schiller",
+      "address1": "5757 Central Ave",
+      "city": "Boulder",
+      "stateCode": "CO",
+      "postalCode": "80301",
+      "countryCode": "US"
+    },
+    "billingSameAsShipping": true,
+    "shippingMethodId": "GC_Parcel",
+    "totals": {
+      "subTotal": 40,
+      "orderDiscount": 0,
+      "shippingCost": 5,
+      "shippingDiscount": 0,
+      "tax": 4.46,
+      "grandTotal": 49.46
+    },
+    "payment": {
+      "cardType": "discover",
+      "lastDigits": "6611"
+    }
+  },
+  {
+    "orderNo": "STG_PSA0166453",
+    "environment": "staging",
+    "placedAt": "2026-12-10T06:22:22.336Z",
+    "email": "jerald.casper@gmail.com",
+    "currency": "USD",
+    "products": [
+      {
+        "pid": "807350",
+        "name": "White — MagSafe PowerPack",
+        "quantity": 1,
+        "unitPrice": 40
+      },
+      {
+        "pid": "809784",
+        "name": "Proper Bow — MagSafe PopGrip",
+        "quantity": 1,
+        "unitPrice": 35
+      }
+    ],
+    "shippingAddress": {
+      "firstName": "Jerald",
+      "lastName": "Casper",
+      "address1": "5757 Central Ave",
+      "city": "Boulder",
+      "stateCode": "CO",
+      "postalCode": "80301",
+      "countryCode": "US"
+    },
+    "billingAddress": {
+      "firstName": "Jerald",
+      "lastName": "Casper",
+      "address1": "5757 Central Ave",
+      "city": "Boulder",
+      "stateCode": "CO",
+      "postalCode": "80301",
+      "countryCode": "US"
+    },
+    "billingSameAsShipping": true,
+    "shippingMethodId": "GC_Parcel",
+    "totals": {
+      "subTotal": 75,
+      "orderDiscount": 0,
+      "shippingCost": 5,
+      "shippingDiscount": 5,
+      "tax": 7.22,
+      "grandTotal": 82.22
+    },
+    "payment": {
+      "cardType": "amex",
+      "lastDigits": "0002"
+    }
+  },
+  {
+    "orderNo": "STG_PSA0166454",
+    "environment": "staging",
+    "placedAt": "2026-12-10T06:22:43.123Z",
+    "email": "juana.romaguera@gmail.com",
+    "currency": "USD",
+    "products": [
+      {
+        "pid": "807350",
+        "name": "White — MagSafe PowerPack",
+        "quantity": 1,
+        "unitPrice": 40
+      },
+      {
+        "pid": "807622",
+        "name": "Black — MagSafe Kick-Out Grip & Stand",
+        "quantity": 1,
+        "unitPrice": 40
+      },
+      {
+        "pid": "806828",
+        "name": "Black — MagSafe PopGrip",
+        "quantity": 1,
+        "unitPrice": 30
+      },
+      {
+        "pid": "809784",
+        "name": "Proper Bow — MagSafe PopGrip",
+        "quantity": 1,
+        "unitPrice": 35
+      }
+    ],
+    "shippingAddress": {
+      "firstName": "Juana",
+      "lastName": "Romaguera",
+      "address1": "5757 Central Ave",
+      "city": "Boulder",
+      "stateCode": "CO",
+      "postalCode": "80301",
+      "countryCode": "US"
+    },
+    "billingAddress": {
+      "firstName": "Juana",
+      "lastName": "Romaguera",
+      "address1": "5757 Central Ave",
+      "city": "Boulder",
+      "stateCode": "CO",
+      "postalCode": "80301",
+      "countryCode": "US"
+    },
+    "billingSameAsShipping": true,
+    "shippingMethodId": "GC_Parcel",
+    "totals": {
+      "subTotal": 145,
+      "orderDiscount": 0,
+      "shippingCost": 5,
+      "shippingDiscount": 5,
+      "tax": 13.65,
+      "grandTotal": 158.65
+    },
+    "payment": {
+      "cardType": "amex",
+      "lastDigits": "0002"
+    }
+  },
+  {
+    "orderNo": "STG_PSA0166455",
+    "environment": "staging",
+    "placedAt": "2026-12-10T06:23:20.757Z",
+    "email": "jayda.white@gmail.com",
+    "currency": "USD",
+    "products": [
+      {
+        "pid": "807350",
+        "name": "White — MagSafe PowerPack",
+        "quantity": 1,
+        "unitPrice": 40
+      },
+      {
+        "pid": "806828",
+        "name": "Black — MagSafe PopGrip",
+        "quantity": 1,
+        "unitPrice": 30
+      }
+    ],
+    "shippingAddress": {
+      "firstName": "Jayda",
+      "lastName": "White",
+      "address1": "5757 Central Ave",
+      "city": "Boulder",
+      "stateCode": "CO",
+      "postalCode": "80301",
+      "countryCode": "US"
+    },
+    "billingAddress": {
+      "firstName": "Jayda",
+      "lastName": "White",
+      "address1": "5757 Central Ave",
+      "city": "Boulder",
+      "stateCode": "CO",
+      "postalCode": "80301",
+      "countryCode": "US"
+    },
+    "billingSameAsShipping": true,
+    "shippingMethodId": "GC_Parcel",
+    "totals": {
+      "subTotal": 70,
+      "orderDiscount": 0,
+      "shippingCost": 5,
+      "shippingDiscount": 5,
+      "tax": 6.76,
+      "grandTotal": 76.76
+    },
+    "payment": {
+      "cardType": "visa",
+      "lastDigits": "1111"
+    }
+  },
+  {
+    "orderNo": "STG_PSA0166456",
+    "environment": "staging",
+    "placedAt": "2026-12-10T06:23:39.830Z",
+    "email": "kpatel@popsockets.com",
+    "registered": true,
+    "currency": "USD",
+    "products": [
+      {
+        "pid": "807350",
+        "name": "White — MagSafe PowerPack",
+        "quantity": 1,
+        "unitPrice": 20
+      }
+    ],
+    "shippingAddress": {
+      "firstName": "Krupen",
+      "lastName": "Patel",
+      "address1": "5757 Central Ave",
+      "city": "Boulder",
+      "stateCode": "CO",
+      "postalCode": "80301",
+      "countryCode": "US"
+    },
+    "billingAddress": {
+      "firstName": "Krupen",
+      "lastName": "Patel",
+      "address1": "5757 Central Ave",
+      "city": "Boulder",
+      "stateCode": "CO",
+      "postalCode": "80301",
+      "countryCode": "US"
+    },
+    "billingSameAsShipping": true,
+    "shippingMethodId": "GC_Parcel",
+    "totals": {
+      "subTotal": 20,
+      "orderDiscount": 0,
+      "shippingCost": 5,
+      "shippingDiscount": 5,
+      "tax": 2.16,
+      "grandTotal": 22.16
+    },
+    "payment": {
+      "cardType": "visa",
+      "lastDigits": "1111"
+    }
+  },
+  {
+    "orderNo": "STG_PSA0166457",
+    "environment": "staging",
+    "placedAt": "2026-12-10T06:24:19.279Z",
+    "email": "kpatel@popsockets.com",
+    "registered": true,
+    "currency": "USD",
+    "products": [
+      {
+        "pid": "807350",
+        "name": "White — MagSafe PowerPack",
+        "quantity": 1,
+        "unitPrice": 20
+      },
+      {
+        "pid": "116764",
+        "name": "PopOut Ring Pop — MagSafe PopGrip",
+        "quantity": 1,
+        "unitPrice": 10
+      }
+    ],
+    "shippingAddress": {
+      "firstName": "Krupen",
+      "lastName": "Patel",
+      "address1": "5757 Central Ave",
+      "city": "Boulder",
+      "stateCode": "CO",
+      "postalCode": "80301",
+      "countryCode": "US"
+    },
+    "billingAddress": {
+      "firstName": "Krupen",
+      "lastName": "Patel",
+      "address1": "5757 Central Ave",
+      "city": "Boulder",
+      "stateCode": "CO",
+      "postalCode": "80301",
+      "countryCode": "US"
+    },
+    "billingSameAsShipping": true,
+    "shippingMethodId": "GC_Parcel",
+    "totals": {
+      "subTotal": 30,
+      "orderDiscount": 0,
+      "shippingCost": 5,
+      "shippingDiscount": 5,
+      "tax": 3.08,
+      "grandTotal": 33.08
+    },
+    "payment": {
+      "cardType": "mastercard",
+      "lastDigits": "1111"
+    }
+  },
+  {
+    "orderNo": "STG_PSA0166458",
+    "environment": "staging",
+    "placedAt": "2026-12-10T06:25:46.530Z",
+    "email": "brady.walker@gmail.com",
+    "currency": "USD",
+    "products": [
+      {
+        "pid": "807350",
+        "name": "White — MagSafe PowerPack",
+        "quantity": 1,
+        "unitPrice": 40
+      }
+    ],
+    "shippingAddress": {
+      "firstName": "Brady",
+      "lastName": "Walker",
+      "address1": "5757 Central Ave",
+      "city": "Boulder",
+      "stateCode": "CO",
+      "postalCode": "80301",
+      "countryCode": "US"
+    },
+    "billingAddress": {
+      "firstName": "Brady",
+      "lastName": "Walker",
+      "address1": "5757 Central Ave",
+      "city": "Boulder",
+      "stateCode": "CO",
+      "postalCode": "80301",
+      "countryCode": "US"
+    },
+    "billingSameAsShipping": true,
+    "shippingMethodId": "GC_Parcel",
+    "totals": {
+      "subTotal": 40,
+      "orderDiscount": 0,
+      "shippingCost": 5,
+      "shippingDiscount": 0,
+      "tax": 4.46,
+      "grandTotal": 49.46
+    },
+    "payment": {
+      "cardType": "mastercard",
+      "lastDigits": "1111"
+    }
+  },
+  {
+    "orderNo": "STG_PSA0166459",
+    "environment": "staging",
+    "placedAt": "2026-12-10T06:25:46.752Z",
+    "email": "eileen.luettgen@gmail.com",
+    "currency": "USD",
+    "products": [
+      {
+        "pid": "807350",
+        "name": "White — MagSafe PowerPack",
+        "quantity": 1,
+        "unitPrice": 40
+      }
+    ],
+    "shippingAddress": {
+      "firstName": "Eileen",
+      "lastName": "Luettgen",
+      "address1": "5757 Central Ave",
+      "city": "Boulder",
+      "stateCode": "CO",
+      "postalCode": "80301",
+      "countryCode": "US"
+    },
+    "billingAddress": {
+      "firstName": "Eileen",
+      "lastName": "Luettgen",
+      "address1": "5757 Central Ave",
+      "city": "Boulder",
+      "stateCode": "CO",
+      "postalCode": "80301",
+      "countryCode": "US"
+    },
+    "billingSameAsShipping": true,
+    "shippingMethodId": "GC_Parcel",
+    "totals": {
+      "subTotal": 40,
+      "orderDiscount": 0,
+      "shippingCost": 5,
+      "shippingDiscount": 0,
+      "tax": 4.46,
+      "grandTotal": 49.46
+    },
+    "payment": {
+      "cardType": "mastercard",
+      "lastDigits": "1111"
+    }
+  },
+  {
+    "orderNo": "STG_PSA0166460",
+    "environment": "staging",
+    "placedAt": "2026-12-10T06:26:40.912Z",
+    "email": "william.aufderhar@gmail.com",
+    "currency": "USD",
+    "products": [
+      {
+        "pid": "807350",
+        "name": "White — MagSafe PowerPack",
+        "quantity": 1,
+        "unitPrice": 40
+      }
+    ],
+    "shippingAddress": {
+      "firstName": "William",
+      "lastName": "Aufderhar",
+      "address1": "5757 Central Ave",
+      "city": "Boulder",
+      "stateCode": "CO",
+      "postalCode": "80301",
+      "countryCode": "US"
+    },
+    "billingAddress": {
+      "firstName": "William",
+      "lastName": "Aufderhar",
+      "address1": "5757 Central Ave",
+      "city": "Boulder",
+      "stateCode": "CO",
+      "postalCode": "80301",
+      "countryCode": "US"
+    },
+    "billingSameAsShipping": true,
+    "shippingMethodId": "GC_Parcel",
+    "totals": {
+      "subTotal": 40,
+      "orderDiscount": 0,
+      "shippingCost": 5,
+      "shippingDiscount": 0,
+      "tax": 4.46,
+      "grandTotal": 49.46
+    },
+    "payment": {
+      "cardType": "amex",
+      "lastDigits": "0002"
+    }
+  },
+  {
+    "orderNo": "STG_PSA0166461",
+    "environment": "staging",
+    "placedAt": "2026-12-10T06:30:57.037Z",
+    "email": "dorthy.reichel@gmail.com",
+    "currency": "USD",
+    "products": [
+      {
+        "pid": "807350",
+        "name": "White — MagSafe PowerPack",
+        "quantity": 1,
+        "unitPrice": 40
+      }
+    ],
+    "shippingAddress": {
+      "firstName": "Dorthy",
+      "lastName": "Reichel",
+      "address1": "5757 Central Ave",
+      "city": "Boulder",
+      "stateCode": "CO",
+      "postalCode": "80301",
+      "countryCode": "US"
+    },
+    "billingAddress": {
+      "firstName": "Dorthy",
+      "lastName": "Reichel",
+      "address1": "5757 Central Ave",
+      "city": "Boulder",
+      "stateCode": "CO",
+      "postalCode": "80301",
+      "countryCode": "US"
+    },
+    "billingSameAsShipping": true,
+    "shippingMethodId": "GC_Parcel",
+    "totals": {
+      "subTotal": 40,
+      "orderDiscount": 0,
+      "shippingCost": 5,
+      "shippingDiscount": 0,
+      "tax": 4.46,
+      "grandTotal": 49.46
+    },
+    "payment": {
+      "cardType": "discover",
+      "lastDigits": "6611"
+    }
+  },
+  {
+    "orderNo": "STG_PSA0166462",
+    "environment": "staging",
+    "placedAt": "2026-12-10T06:31:16.813Z",
+    "email": "devonte.bartell@gmail.com",
+    "currency": "USD",
+    "products": [
+      {
+        "pid": "807350",
+        "name": "White — MagSafe PowerPack",
+        "quantity": 1,
+        "unitPrice": 40
+      },
+      {
+        "pid": "806828",
+        "name": "Black — MagSafe PopGrip",
+        "quantity": 1,
+        "unitPrice": 30
+      }
+    ],
+    "shippingAddress": {
+      "firstName": "Devonte",
+      "lastName": "Bartell",
+      "address1": "5757 Central Ave",
+      "city": "Boulder",
+      "stateCode": "CO",
+      "postalCode": "80301",
+      "countryCode": "US"
+    },
+    "billingAddress": {
+      "firstName": "Devonte",
+      "lastName": "Bartell",
+      "address1": "5757 Central Ave",
+      "city": "Boulder",
+      "stateCode": "CO",
+      "postalCode": "80301",
+      "countryCode": "US"
+    },
+    "billingSameAsShipping": true,
+    "shippingMethodId": "GC_Parcel",
+    "totals": {
+      "subTotal": 70,
+      "orderDiscount": 0,
+      "shippingCost": 5,
+      "shippingDiscount": 5,
+      "tax": 6.76,
+      "grandTotal": 76.76
+    },
+    "payment": {
+      "cardType": "amex",
+      "lastDigits": "0002"
+    }
+  },
+  {
+    "orderNo": "STG_PSA0166463",
+    "environment": "staging",
+    "placedAt": "2026-12-10T06:36:15.794Z",
+    "email": "mackenzie.strosinpagac@gmail.com",
+    "currency": "USD",
+    "products": [
+      {
+        "pid": "807350",
+        "name": "White — MagSafe PowerPack",
+        "quantity": 1,
+        "unitPrice": 40
+      },
+      {
+        "pid": "712774",
+        "name": "The Flirt — MagSafe PopGrip",
+        "quantity": 1,
+        "unitPrice": 15
+      }
+    ],
+    "shippingAddress": {
+      "firstName": "Mackenzie",
+      "lastName": "StrosinPagac",
+      "address1": "5757 Central Ave",
+      "city": "Boulder",
+      "stateCode": "CO",
+      "postalCode": "80301",
+      "countryCode": "US"
+    },
+    "billingAddress": {
+      "firstName": "Mackenzie",
+      "lastName": "StrosinPagac",
+      "address1": "5757 Central Ave",
+      "city": "Boulder",
+      "stateCode": "CO",
+      "postalCode": "80301",
+      "countryCode": "US"
+    },
+    "billingSameAsShipping": true,
+    "shippingMethodId": "GC_Parcel",
+    "totals": {
+      "subTotal": 55,
+      "orderDiscount": 0,
+      "shippingCost": 5,
+      "shippingDiscount": 0,
+      "tax": 5.84,
+      "grandTotal": 65.84
+    },
+    "payment": {
+      "cardType": "visa",
+      "lastDigits": "1111"
+    }
+  },
+  {
+    "orderNo": "STG_PSA0166464",
+    "environment": "staging",
+    "placedAt": "2026-12-10T06:36:18.191Z",
+    "email": "trinity.denesik@gmail.com",
+    "currency": "USD",
+    "products": [
+      {
+        "pid": "807350",
+        "name": "White — MagSafe PowerPack",
+        "quantity": 1,
+        "unitPrice": 40
+      },
+      {
+        "pid": "807622",
+        "name": "Black — MagSafe Kick-Out Grip & Stand",
+        "quantity": 1,
+        "unitPrice": 40
+      },
+      {
+        "pid": "806828",
+        "name": "Black — MagSafe PopGrip",
+        "quantity": 1,
+        "unitPrice": 30
+      },
+      {
+        "pid": "809784",
+        "name": "Proper Bow — MagSafe PopGrip",
+        "quantity": 1,
+        "unitPrice": 35
+      }
+    ],
+    "shippingAddress": {
+      "firstName": "Trinity",
+      "lastName": "Denesik",
+      "address1": "5757 Central Ave",
+      "city": "Boulder",
+      "stateCode": "CO",
+      "postalCode": "80301",
+      "countryCode": "US"
+    },
+    "billingAddress": {
+      "firstName": "Trinity",
+      "lastName": "Denesik",
+      "address1": "5757 Central Ave",
+      "city": "Boulder",
+      "stateCode": "CO",
+      "postalCode": "80301",
+      "countryCode": "US"
+    },
+    "billingSameAsShipping": true,
+    "shippingMethodId": "GC_Parcel",
+    "totals": {
+      "subTotal": 145,
+      "orderDiscount": 0,
+      "shippingCost": 5,
+      "shippingDiscount": 5,
+      "tax": 13.65,
+      "grandTotal": 158.65
+    },
+    "payment": {
+      "cardType": "amex",
+      "lastDigits": "0002"
+    }
+  },
+  {
+    "orderNo": "STG_PSA0166465",
+    "environment": "staging",
+    "placedAt": "2026-12-10T06:40:47.421Z",
+    "email": "kpatel@popsockets.com",
+    "registered": true,
+    "currency": "USD",
+    "products": [
+      {
+        "pid": "807350",
+        "name": "White — MagSafe PowerPack",
+        "quantity": 1,
+        "unitPrice": 20
+      }
+    ],
+    "shippingAddress": {
+      "firstName": "Krupen",
+      "lastName": "Patel",
+      "address1": "5757 Central Ave",
+      "city": "Boulder",
+      "stateCode": "CO",
+      "postalCode": "80301",
+      "countryCode": "US"
+    },
+    "billingAddress": {
+      "firstName": "Krupen",
+      "lastName": "Patel",
+      "address1": "5757 Central Ave",
+      "city": "Boulder",
+      "stateCode": "CO",
+      "postalCode": "80301",
+      "countryCode": "US"
+    },
+    "billingSameAsShipping": true,
+    "shippingMethodId": "GC_Parcel",
+    "totals": {
+      "subTotal": 20,
+      "orderDiscount": 0,
+      "shippingCost": 5,
+      "shippingDiscount": 5,
+      "tax": 2.16,
+      "grandTotal": 22.16
+    },
+    "payment": {
+      "cardType": "visa",
+      "lastDigits": "1111"
+    }
+  },
+  {
+    "orderNo": "STG_PSA0166466",
+    "environment": "staging",
+    "placedAt": "2026-12-10T06:41:34.541Z",
+    "email": "kpatel@popsockets.com",
+    "registered": true,
+    "currency": "USD",
+    "products": [
+      {
+        "pid": "807350",
+        "name": "White — MagSafe PowerPack",
+        "quantity": 1,
+        "unitPrice": 20
+      },
+      {
+        "pid": "712774",
+        "name": "The Flirt — MagSafe PopGrip",
+        "quantity": 1,
+        "unitPrice": 7.5
+      }
+    ],
+    "shippingAddress": {
+      "firstName": "Krupen",
+      "lastName": "Patel",
+      "address1": "5757 Central Ave",
+      "city": "Boulder",
+      "stateCode": "CO",
+      "postalCode": "80301",
+      "countryCode": "US"
+    },
+    "billingAddress": {
+      "firstName": "Krupen",
+      "lastName": "Patel",
+      "address1": "5757 Central Ave",
+      "city": "Boulder",
+      "stateCode": "CO",
+      "postalCode": "80301",
+      "countryCode": "US"
+    },
+    "billingSameAsShipping": true,
+    "shippingMethodId": "GC_Parcel",
+    "totals": {
+      "subTotal": 27.5,
+      "orderDiscount": 0,
+      "shippingCost": 5,
+      "shippingDiscount": 5,
+      "tax": 2.85,
+      "grandTotal": 30.35
+    },
+    "payment": {
+      "cardType": "mastercard",
+      "lastDigits": "1111"
+    }
+  },
+  {
+    "orderNo": "STG_PSA0166477",
+    "environment": "staging",
+    "placedAt": "2026-12-10T12:18:27.876Z",
+    "email": "oceane.marquardt@gmail.com",
+    "currency": "USD",
+    "products": [
+      {
+        "pid": "807350",
+        "name": "White — MagSafe PowerPack",
+        "quantity": 1,
+        "unitPrice": 40
+      },
+      {
+        "pid": "807622",
+        "name": "Black — MagSafe Kick-Out Grip & Stand",
+        "quantity": 1,
+        "unitPrice": 40
+      },
+      {
+        "pid": "806828",
+        "name": "Black — MagSafe PopGrip",
+        "quantity": 1,
+        "unitPrice": 30
+      }
+    ],
+    "shippingAddress": {
+      "firstName": "Oceane",
+      "lastName": "Marquardt",
+      "address1": "5757 Central Ave",
+      "city": "Boulder",
+      "stateCode": "CO",
+      "postalCode": "80301",
+      "countryCode": "US"
+    },
+    "billingAddress": {
+      "firstName": "Oceane",
+      "lastName": "Marquardt",
+      "address1": "5757 Central Ave",
+      "city": "Boulder",
+      "stateCode": "CO",
+      "postalCode": "80301",
+      "countryCode": "US"
+    },
+    "billingSameAsShipping": true,
+    "shippingMethodId": "GC_Parcel",
+    "totals": {
+      "subTotal": 110,
+      "orderDiscount": 0,
+      "shippingCost": 5,
+      "shippingDiscount": 5,
+      "tax": 10.44,
+      "grandTotal": 120.44
+    },
+    "payment": {
+      "cardType": "amex",
+      "lastDigits": "0002"
+    }
+  },
+  {
+    "orderNo": "STG_PSA0166478",
+    "environment": "staging",
+    "placedAt": "2026-12-10T12:37:40.506Z",
+    "email": "jany.schmidt@gmail.com",
+    "currency": "USD",
+    "products": [
+      {
+        "pid": "807350",
+        "name": "White — MagSafe PowerPack",
+        "quantity": 1,
+        "unitPrice": 40
+      },
+      {
+        "pid": "807622",
+        "name": "Black — MagSafe Kick-Out Grip & Stand",
+        "quantity": 1,
+        "unitPrice": 40
+      },
+      {
+        "pid": "806828",
+        "name": "Black — MagSafe PopGrip",
+        "quantity": 1,
+        "unitPrice": 30
+      }
+    ],
+    "shippingAddress": {
+      "firstName": "Jany",
+      "lastName": "Schmidt",
+      "address1": "5757 Central Ave",
+      "city": "Boulder",
+      "stateCode": "CO",
+      "postalCode": "80301",
+      "countryCode": "US"
+    },
+    "billingAddress": {
+      "firstName": "Jany",
+      "lastName": "Schmidt",
+      "address1": "5757 Central Ave",
+      "city": "Boulder",
+      "stateCode": "CO",
+      "postalCode": "80301",
+      "countryCode": "US"
+    },
+    "billingSameAsShipping": true,
+    "shippingMethodId": "GC_Parcel",
+    "totals": {
+      "subTotal": 110,
+      "orderDiscount": 0,
+      "shippingCost": 5,
+      "shippingDiscount": 5,
+      "tax": 10.44,
+      "grandTotal": 120.44
+    },
+    "payment": {
+      "cardType": "amex",
+      "lastDigits": "0002"
+    }
+  },
+  {
+    "orderNo": "STG_PSA0166484",
+    "environment": "staging",
+    "placedAt": "2026-12-10T14:41:36.381Z",
+    "email": "dudley.volkman@gmail.com",
+    "currency": "USD",
+    "products": [
+      {
+        "pid": "806828",
+        "name": "Black — MagSafe PopGrip",
+        "quantity": 1,
+        "unitPrice": 30
+      }
+    ],
+    "shippingAddress": {
+      "firstName": "Dudley",
+      "lastName": "Volkman",
+      "address1": "5757 Central Ave",
+      "city": "Boulder",
+      "stateCode": "CO",
+      "postalCode": "80301",
+      "countryCode": "US"
+    },
+    "billingAddress": {
+      "firstName": "Dudley",
+      "lastName": "Volkman",
+      "address1": "5757 Central Ave",
+      "city": "Boulder",
+      "stateCode": "CO",
+      "postalCode": "80301",
+      "countryCode": "US"
+    },
+    "billingSameAsShipping": true,
+    "shippingMethodId": "GC_Parcel",
+    "totals": {
+      "subTotal": 30,
+      "orderDiscount": 0,
+      "shippingCost": 5,
+      "shippingDiscount": 0,
+      "tax": 3.54,
+      "grandTotal": 38.54
+    },
+    "payment": {
+      "cardType": "mastercard",
+      "lastDigits": "1111"
+    }
+  },
+  {
+    "orderNo": "STG_PSA0166485",
+    "environment": "staging",
+    "placedAt": "2026-12-10T14:41:37.492Z",
+    "email": "cielo.botsford@gmail.com",
+    "currency": "USD",
+    "products": [
+      {
+        "pid": "807622",
+        "name": "Black — MagSafe Kick-Out Grip & Stand",
+        "quantity": 1,
+        "unitPrice": 40
+      }
+    ],
+    "shippingAddress": {
+      "firstName": "Cielo",
+      "lastName": "Botsford",
+      "address1": "5757 Central Ave",
+      "city": "Boulder",
+      "stateCode": "CO",
+      "postalCode": "80301",
+      "countryCode": "US"
+    },
+    "billingAddress": {
+      "firstName": "Cielo",
+      "lastName": "Botsford",
+      "address1": "5757 Central Ave",
+      "city": "Boulder",
+      "stateCode": "CO",
+      "postalCode": "80301",
+      "countryCode": "US"
+    },
+    "billingSameAsShipping": true,
+    "shippingMethodId": "GC_Parcel",
+    "totals": {
+      "subTotal": 40,
+      "orderDiscount": 0,
+      "shippingCost": 5,
+      "shippingDiscount": 0,
+      "tax": 4.46,
+      "grandTotal": 49.46
+    },
+    "payment": {
+      "cardType": "mastercard",
+      "lastDigits": "1111"
+    }
+  },
+  {
+    "orderNo": "STG_PSA0166486",
+    "environment": "staging",
+    "placedAt": "2026-12-10T14:41:39.565Z",
+    "email": "talia.maggio@gmail.com",
+    "currency": "USD",
+    "products": [
+      {
+        "pid": "807350",
+        "name": "White — MagSafe PowerPack",
+        "quantity": 1,
+        "unitPrice": 40
+      }
+    ],
+    "shippingAddress": {
+      "firstName": "Talia",
+      "lastName": "Maggio",
+      "address1": "5757 Central Ave",
+      "city": "Boulder",
+      "stateCode": "CO",
+      "postalCode": "80301",
+      "countryCode": "US"
+    },
+    "billingAddress": {
+      "firstName": "Talia",
+      "lastName": "Maggio",
+      "address1": "5757 Central Ave",
+      "city": "Boulder",
+      "stateCode": "CO",
+      "postalCode": "80301",
+      "countryCode": "US"
+    },
+    "billingSameAsShipping": true,
+    "shippingMethodId": "GC_Parcel",
+    "totals": {
+      "subTotal": 40,
+      "orderDiscount": 0,
+      "shippingCost": 5,
+      "shippingDiscount": 0,
+      "tax": 4.46,
+      "grandTotal": 49.46
+    },
+    "payment": {
+      "cardType": "visa",
+      "lastDigits": "1111"
+    }
+  },
+  {
+    "orderNo": "STG_PSA0166632",
+    "environment": "staging",
+    "placedAt": "2026-12-14T12:46:06.385Z",
+    "email": "tod.pfannerstill@gmail.com",
+    "currency": "USD",
+    "products": [
+      {
+        "pid": "807350",
+        "name": "White — MagSafe PowerPack",
+        "quantity": 1,
+        "unitPrice": 40
+      },
+      {
+        "pid": "807622",
+        "name": "Black — MagSafe Kick-Out Grip & Stand",
+        "quantity": 1,
+        "unitPrice": 40
+      },
+      {
+        "pid": "806828",
+        "name": "Black — MagSafe PopGrip",
+        "quantity": 1,
+        "unitPrice": 30
+      }
+    ],
+    "shippingAddress": {
+      "firstName": "Tod",
+      "lastName": "Pfannerstill",
+      "address1": "5757 Central Ave",
+      "city": "Boulder",
+      "stateCode": "CO",
+      "postalCode": "80301",
+      "countryCode": "US"
+    },
+    "billingAddress": {
+      "firstName": "Tod",
+      "lastName": "Pfannerstill",
+      "address1": "5757 Central Ave",
+      "city": "Boulder",
+      "stateCode": "CO",
+      "postalCode": "80301",
+      "countryCode": "US"
+    },
+    "billingSameAsShipping": true,
+    "shippingMethodId": "GC_Parcel",
+    "totals": {
+      "subTotal": 110,
+      "orderDiscount": 0,
+      "shippingCost": 5,
+      "shippingDiscount": 5,
+      "tax": 10.44,
+      "grandTotal": 120.44
+    },
+    "payment": {
+      "cardType": "visa",
+      "lastDigits": "1111"
+    }
+  },
+  {
+    "orderNo": "STG_PSA0166633",
+    "environment": "staging",
+    "placedAt": "2026-12-14T12:54:58.003Z",
+    "email": "linwood.brakus@gmail.com",
+    "currency": "USD",
+    "products": [
+      {
+        "pid": "807350",
+        "name": "White — MagSafe PowerPack",
+        "quantity": 1,
+        "unitPrice": 40
+      },
+      {
+        "pid": "807622",
+        "name": "Black — MagSafe Kick-Out Grip & Stand",
+        "quantity": 1,
+        "unitPrice": 40
+      },
+      {
+        "pid": "806828",
+        "name": "Black — MagSafe PopGrip",
+        "quantity": 1,
+        "unitPrice": 30
+      }
+    ],
+    "shippingAddress": {
+      "firstName": "Linwood",
+      "lastName": "Brakus",
+      "address1": "5757 Central Ave",
+      "city": "Boulder",
+      "stateCode": "CO",
+      "postalCode": "80301",
+      "countryCode": "US"
+    },
+    "billingAddress": {
+      "firstName": "Linwood",
+      "lastName": "Brakus",
+      "address1": "5757 Central Ave",
+      "city": "Boulder",
+      "stateCode": "CO",
+      "postalCode": "80301",
+      "countryCode": "US"
+    },
+    "billingSameAsShipping": true,
+    "shippingMethodId": "GC_Parcel",
+    "totals": {
+      "subTotal": 110,
+      "orderDiscount": 0,
+      "shippingCost": 5,
+      "shippingDiscount": 5,
+      "tax": 10.44,
+      "grandTotal": 120.44
+    },
+    "payment": {
+      "cardType": "visa",
+      "lastDigits": "1111"
+    }
+  },
+  {
+    "orderNo": "STG_PSA0166634",
+    "environment": "staging",
+    "placedAt": "2026-12-14T13:20:17.186Z",
+    "email": "avis.ullrich@gmail.com",
+    "currency": "USD",
+    "products": [
+      {
+        "pid": "807350",
+        "name": "White — MagSafe PowerPack",
+        "quantity": 1,
+        "unitPrice": 40
+      }
+    ],
+    "shippingAddress": {
+      "firstName": "Avis",
+      "lastName": "Ullrich",
+      "address1": "5757 Central Ave",
+      "city": "Boulder",
+      "stateCode": "CO",
+      "postalCode": "80301",
+      "countryCode": "US"
+    },
+    "billingAddress": {
+      "firstName": "Avis",
+      "lastName": "Ullrich",
+      "address1": "5757 Central Ave",
+      "city": "Boulder",
+      "stateCode": "CO",
+      "postalCode": "80301",
+      "countryCode": "US"
+    },
+    "billingSameAsShipping": true,
+    "shippingMethodId": "GC_Parcel",
+    "totals": {
+      "subTotal": 40,
+      "orderDiscount": 0,
+      "shippingCost": 5,
+      "shippingDiscount": 0,
+      "tax": 4.46,
+      "grandTotal": 49.46
+    },
+    "payment": {
+      "cardType": "mastercard",
+      "lastDigits": "1111"
+    }
+  },
+  {
+    "orderNo": "STG_PSA0166635",
+    "environment": "staging",
+    "placedAt": "2026-12-14T13:20:18.479Z",
+    "email": "savanah.stark@gmail.com",
+    "currency": "USD",
+    "products": [
+      {
+        "pid": "807350",
+        "name": "White — MagSafe PowerPack",
+        "quantity": 1,
+        "unitPrice": 40
+      }
+    ],
+    "shippingAddress": {
+      "firstName": "Savanah",
+      "lastName": "Stark",
+      "address1": "5757 Central Ave",
+      "city": "Boulder",
+      "stateCode": "CO",
+      "postalCode": "80301",
+      "countryCode": "US"
+    },
+    "billingAddress": {
+      "firstName": "Savanah",
+      "lastName": "Stark",
+      "address1": "5757 Central Ave",
+      "city": "Boulder",
+      "stateCode": "CO",
+      "postalCode": "80301",
+      "countryCode": "US"
+    },
+    "billingSameAsShipping": true,
+    "shippingMethodId": "GC_Parcel",
+    "totals": {
+      "subTotal": 40,
+      "orderDiscount": 0,
+      "shippingCost": 5,
+      "shippingDiscount": 0,
+      "tax": 4.46,
+      "grandTotal": 49.46
+    },
+    "payment": {
+      "cardType": "mastercard",
+      "lastDigits": "1111"
+    }
+  },
+  {
+    "orderNo": "STG_PSA0166636",
+    "environment": "staging",
+    "placedAt": "2026-12-14T13:21:16.023Z",
+    "email": "kiana.armstrongrunolfsdottir@gmail.com",
+    "currency": "USD",
+    "products": [
+      {
+        "pid": "807350",
+        "name": "White — MagSafe PowerPack",
+        "quantity": 1,
+        "unitPrice": 40
+      }
+    ],
+    "shippingAddress": {
+      "firstName": "Kiana",
+      "lastName": "ArmstrongRunolfsdottir",
+      "address1": "5757 Central Ave",
+      "city": "Boulder",
+      "stateCode": "CO",
+      "postalCode": "80301",
+      "countryCode": "US"
+    },
+    "billingAddress": {
+      "firstName": "Kiana",
+      "lastName": "ArmstrongRunolfsdottir",
+      "address1": "5757 Central Ave",
+      "city": "Boulder",
+      "stateCode": "CO",
+      "postalCode": "80301",
+      "countryCode": "US"
+    },
+    "billingSameAsShipping": true,
+    "shippingMethodId": "GC_Parcel",
+    "totals": {
+      "subTotal": 40,
+      "orderDiscount": 0,
+      "shippingCost": 5,
+      "shippingDiscount": 0,
+      "tax": 4.46,
+      "grandTotal": 49.46
+    },
+    "payment": {
+      "cardType": "amex",
+      "lastDigits": "0002"
+    }
+  },
+  {
+    "orderNo": "STG_PSA0166637",
+    "environment": "staging",
+    "placedAt": "2026-12-14T13:25:32.906Z",
+    "email": "alec.schroeder@gmail.com",
+    "currency": "USD",
+    "products": [
+      {
+        "pid": "807350",
+        "name": "White — MagSafe PowerPack",
+        "quantity": 1,
+        "unitPrice": 40
+      }
+    ],
+    "shippingAddress": {
+      "firstName": "Alec",
+      "lastName": "Schroeder",
+      "address1": "5757 Central Ave",
+      "city": "Boulder",
+      "stateCode": "CO",
+      "postalCode": "80301",
+      "countryCode": "US"
+    },
+    "billingAddress": {
+      "firstName": "Alec",
+      "lastName": "Schroeder",
+      "address1": "5757 Central Ave",
+      "city": "Boulder",
+      "stateCode": "CO",
+      "postalCode": "80301",
+      "countryCode": "US"
+    },
+    "billingSameAsShipping": true,
+    "shippingMethodId": "GC_Parcel",
+    "totals": {
+      "subTotal": 40,
+      "orderDiscount": 0,
+      "shippingCost": 5,
+      "shippingDiscount": 0,
+      "tax": 4.46,
+      "grandTotal": 49.46
+    },
+    "payment": {
+      "cardType": "discover",
+      "lastDigits": "6611"
+    }
+  },
+  {
+    "orderNo": "STG_PSA0166638",
+    "environment": "staging",
+    "placedAt": "2026-12-14T13:25:54.078Z",
+    "email": "gilbert.hickle@gmail.com",
+    "currency": "USD",
+    "products": [
+      {
+        "pid": "807350",
+        "name": "White — MagSafe PowerPack",
+        "quantity": 1,
+        "unitPrice": 40
+      },
+      {
+        "pid": "807622",
+        "name": "Black — MagSafe Kick-Out Grip & Stand",
+        "quantity": 1,
+        "unitPrice": 40
+      },
+      {
+        "pid": "806828",
+        "name": "Black — MagSafe PopGrip",
+        "quantity": 1,
+        "unitPrice": 30
+      }
+    ],
+    "shippingAddress": {
+      "firstName": "Gilbert",
+      "lastName": "Hickle",
+      "address1": "5757 Central Ave",
+      "city": "Boulder",
+      "stateCode": "CO",
+      "postalCode": "80301",
+      "countryCode": "US"
+    },
+    "billingAddress": {
+      "firstName": "Gilbert",
+      "lastName": "Hickle",
+      "address1": "5757 Central Ave",
+      "city": "Boulder",
+      "stateCode": "CO",
+      "postalCode": "80301",
+      "countryCode": "US"
+    },
+    "billingSameAsShipping": true,
+    "shippingMethodId": "GC_Parcel",
+    "totals": {
+      "subTotal": 110,
+      "orderDiscount": 0,
+      "shippingCost": 5,
+      "shippingDiscount": 5,
+      "tax": 10.44,
+      "grandTotal": 120.44
+    },
+    "payment": {
+      "cardType": "visa",
+      "lastDigits": "1111"
+    }
+  },
+  {
+    "orderNo": "STG_PSA0166639",
+    "environment": "staging",
+    "placedAt": "2026-12-14T13:31:18.777Z",
+    "email": "camden.beier@gmail.com",
+    "currency": "USD",
+    "products": [
+      {
+        "pid": "807350",
+        "name": "White — MagSafe PowerPack",
+        "quantity": 1,
+        "unitPrice": 40
+      },
+      {
+        "pid": "712774",
+        "name": "The Flirt — MagSafe PopGrip",
+        "quantity": 1,
+        "unitPrice": 15
+      }
+    ],
+    "shippingAddress": {
+      "firstName": "Camden",
+      "lastName": "Beier",
+      "address1": "5757 Central Ave",
+      "city": "Boulder",
+      "stateCode": "CO",
+      "postalCode": "80301",
+      "countryCode": "US"
+    },
+    "billingAddress": {
+      "firstName": "Camden",
+      "lastName": "Beier",
+      "address1": "5757 Central Ave",
+      "city": "Boulder",
+      "stateCode": "CO",
+      "postalCode": "80301",
+      "countryCode": "US"
+    },
+    "billingSameAsShipping": true,
+    "shippingMethodId": "GC_Parcel",
+    "totals": {
+      "subTotal": 55,
+      "orderDiscount": 0,
+      "shippingCost": 5,
+      "shippingDiscount": 0,
+      "tax": 5.84,
+      "grandTotal": 65.84
+    },
+    "payment": {
+      "cardType": "amex",
+      "lastDigits": "0002"
+    }
+  },
+  {
+    "orderNo": "STG_PSA0166640",
+    "environment": "staging",
+    "placedAt": "2026-12-14T13:31:57.273Z",
+    "email": "dannie.bayer@gmail.com",
+    "currency": "USD",
+    "products": [
+      {
+        "pid": "807350",
+        "name": "White — MagSafe PowerPack",
+        "quantity": 1,
+        "unitPrice": 40
+      },
+      {
+        "pid": "807622",
+        "name": "Black — MagSafe Kick-Out Grip & Stand",
+        "quantity": 1,
+        "unitPrice": 40
+      },
+      {
+        "pid": "806828",
+        "name": "Black — MagSafe PopGrip",
+        "quantity": 1,
+        "unitPrice": 30
+      }
+    ],
+    "shippingAddress": {
+      "firstName": "Dannie",
+      "lastName": "Bayer",
+      "address1": "5757 Central Ave",
+      "city": "Boulder",
+      "stateCode": "CO",
+      "postalCode": "80301",
+      "countryCode": "US"
+    },
+    "billingAddress": {
+      "firstName": "Dannie",
+      "lastName": "Bayer",
+      "address1": "5757 Central Ave",
+      "city": "Boulder",
+      "stateCode": "CO",
+      "postalCode": "80301",
+      "countryCode": "US"
+    },
+    "billingSameAsShipping": true,
+    "shippingMethodId": "GC_Parcel",
+    "totals": {
+      "subTotal": 110,
+      "orderDiscount": 0,
+      "shippingCost": 5,
+      "shippingDiscount": 5,
+      "tax": 10.44,
+      "grandTotal": 120.44
+    },
+    "payment": {
+      "cardType": "amex",
+      "lastDigits": "0002"
+    }
+  },
+  {
+    "orderNo": "STG_PSA0166641",
+    "environment": "staging",
+    "placedAt": "2026-12-14T13:36:02.424Z",
+    "email": "sharon.frami@gmail.com",
+    "currency": "USD",
+    "products": [
+      {
+        "pid": "807350",
+        "name": "White — MagSafe PowerPack",
+        "quantity": 1,
+        "unitPrice": 40
+      },
+      {
+        "pid": "712774",
+        "name": "The Flirt — MagSafe PopGrip",
+        "quantity": 1,
+        "unitPrice": 15
+      }
+    ],
+    "shippingAddress": {
+      "firstName": "Sharon",
+      "lastName": "Frami",
+      "address1": "5757 Central Ave",
+      "city": "Boulder",
+      "stateCode": "CO",
+      "postalCode": "80301",
+      "countryCode": "US"
+    },
+    "billingAddress": {
+      "firstName": "Sharon",
+      "lastName": "Frami",
+      "address1": "5757 Central Ave",
+      "city": "Boulder",
+      "stateCode": "CO",
+      "postalCode": "80301",
+      "countryCode": "US"
+    },
+    "billingSameAsShipping": true,
+    "shippingMethodId": "GC_Parcel",
+    "totals": {
+      "subTotal": 55,
+      "orderDiscount": 0,
+      "shippingCost": 5,
+      "shippingDiscount": 0,
+      "tax": 5.84,
+      "grandTotal": 65.84
+    },
+    "payment": {
+      "cardType": "visa",
+      "lastDigits": "1111"
+    }
+  },
+  {
+    "orderNo": "STG_PSA0166642",
+    "environment": "staging",
+    "placedAt": "2026-12-14T13:36:18.581Z",
+    "email": "kpatel@popsockets.com",
+    "registered": true,
+    "currency": "USD",
+    "products": [
+      {
+        "pid": "807350",
+        "name": "White — MagSafe PowerPack",
+        "quantity": 1,
+        "unitPrice": 20
+      }
+    ],
+    "shippingAddress": {
+      "firstName": "Krupen",
+      "lastName": "Patel",
+      "address1": "5757 Central Ave",
+      "city": "Boulder",
+      "stateCode": "CO",
+      "postalCode": "80301",
+      "countryCode": "US"
+    },
+    "billingAddress": {
+      "firstName": "Krupen",
+      "lastName": "Patel",
+      "address1": "5757 Central Ave",
+      "city": "Boulder",
+      "stateCode": "CO",
+      "postalCode": "80301",
+      "countryCode": "US"
+    },
+    "billingSameAsShipping": true,
+    "shippingMethodId": "GC_Parcel",
+    "totals": {
+      "subTotal": 20,
+      "orderDiscount": 0,
+      "shippingCost": 5,
+      "shippingDiscount": 5,
+      "tax": 2.16,
+      "grandTotal": 22.16
+    },
+    "payment": {
+      "cardType": "visa",
+      "lastDigits": "1111"
+    }
+  },
+  {
+    "orderNo": "STG_PSA0166643",
+    "environment": "staging",
+    "placedAt": "2026-12-14T13:37:34.302Z",
+    "email": "kpatel@popsockets.com",
+    "registered": true,
+    "currency": "USD",
+    "products": [
+      {
+        "pid": "807350",
+        "name": "White — MagSafe PowerPack",
+        "quantity": 1,
+        "unitPrice": 20
+      },
+      {
+        "pid": "809784",
+        "name": "Proper Bow — MagSafe PopGrip",
+        "quantity": 1,
+        "unitPrice": 17.5
+      }
+    ],
+    "shippingAddress": {
+      "firstName": "Krupen",
+      "lastName": "Patel",
+      "address1": "5757 Central Ave",
+      "city": "Boulder",
+      "stateCode": "CO",
+      "postalCode": "80301",
+      "countryCode": "US"
+    },
+    "billingAddress": {
+      "firstName": "Krupen",
+      "lastName": "Patel",
+      "address1": "5757 Central Ave",
+      "city": "Boulder",
+      "stateCode": "CO",
+      "postalCode": "80301",
+      "countryCode": "US"
+    },
+    "billingSameAsShipping": true,
+    "shippingMethodId": "GC_Parcel",
+    "totals": {
+      "subTotal": 37.5,
+      "orderDiscount": 0,
+      "shippingCost": 5,
+      "shippingDiscount": 5,
+      "tax": 3.77,
+      "grandTotal": 41.27
+    },
+    "payment": {
+      "cardType": "mastercard",
+      "lastDigits": "1111"
+    }
   }
 ]

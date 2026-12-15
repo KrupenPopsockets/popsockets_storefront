@@ -16,6 +16,8 @@
     "test:ordersync": "playwright test --project=API --grep @ordersync",
     "test:cancel": "playwright test --project=API --grep @cancelorder",
     "test:partialcancel": "playwright test --project=API --grep @partialcancel",
+    "test:cancelthenship": "playwright test --project=API --grep @cancelthenship",
+    "test:cancelshiprefund": "playwright test --project=API --grep @cancelshiprefund",
     "test:fulfillment": "playwright test --project=API --grep @fulfillment",
     "test:refund": "playwright test --project=API --grep @refund",
     "test:fullrefund": "playwright test --project=API --grep @fullrefund",
