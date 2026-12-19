@@ -32,7 +32,10 @@ export default defineConfig({
   expect: {
     timeout: 30 * 1000,
   },
-  reporter: process.env.CI ? [['html', { open: 'never' }], ['list']] : 'html',
+  // In CI the JSON results feed the GitHub job summary (.github/scripts/write-summary.mjs).
+  reporter: process.env.CI
+    ? [['html', { open: 'never' }], ['list'], ['json', { outputFile: 'reports/results.json' }]]
+    : 'html',
   use: {
     baseURL: process.env.URL,
     trace: 'retain-on-failure',
@@ -61,6 +64,11 @@ export default defineConfig({
       // No browser: specs under tests/api call the storefront controllers directly.
       name: 'API',
       testMatch: API_SPECS,
+      // A retry would place a second real order.
+      retries: 0,
+      // API traces record request headers (OMS Bearer token, SFCC credentials); keep them out of
+      // CI report artifacts.
+      use: { trace: process.env.CI ? 'off' : 'retain-on-failure' },
     },
   ],
 });

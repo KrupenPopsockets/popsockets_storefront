@@ -1,0 +1,155 @@
+name: E2E tests
+
+# Manual runs only: Actions -> "E2E tests" -> Run workflow.
+# Order-placing specs place real orders, so production is not offered.
+on:
+  workflow_dispatch:
+    inputs:
+      environment:
+        description: Environment
+        type: choice
+        options:
+          - staging
+          - development
+        default: staging
+      suite:
+        description: Suite (an npm run test:* script), or "custom" to use spec / grep / project below
+        type: choice
+        options:
+          - api
+          - cancel
+          - partialcancel
+          - cancelthenship
+          - cancelshiprefund
+          - fulfillment
+          - refund
+          - fullrefund
+          - partialrefund
+          - registeredrefund
+          - bulkorder
+          - ordersync
+          - browser-guest
+          - browser-registered
+          - custom
+        default: api
+      spec:
+        description: "custom: spec file or folder, e.g. tests/api/GuestUserFulfillmentApi.spec.ts or tests/api"
+        type: string
+        required: false
+      grep:
+        description: "custom: tag or title to match, e.g. @partialcancel"
+        type: string
+        required: false
+      project:
+        description: "custom: Playwright project"
+        type: choice
+        options:
+          - API
+          - Desktop_Chrome
+        default: API
+      order_count:
+        description: "bulkorder: number of orders (ORDER_COUNT); empty = every bulk_order SKU"
+        type: string
+        required: false
+      order_number:
+        description: "ordersync: SFCC order numbers, comma-separated (ORDER_NUMBER); needed in CI, which has no order ledger"
+        type: string
+        required: false
+
+permissions:
+  contents: read
+
+jobs:
+  test:
+    name: ${{ inputs.suite }} on ${{ inputs.environment }}
+    runs-on: ubuntu-latest
+    # Secrets ENV_FILE and USER_DATA_JSON come from the GitHub environment of the same name.
+    environment: ${{ inputs.environment }}
+    # The OMS "platform order acknowledged" wait alone can take up to 35 minutes.
+    timeout-minutes: 90
+    # One run per environment at a time: parallel runs clash on the site-wide SFCC order job
+    # ("job already running") and on the shared registered account's basket.
+    concurrency:
+      group: e2e-${{ inputs.environment }}
+      cancel-in-progress: false
+    env:
+      CI: 'true'
+      PROJECTNAME: popsockets
+      ENVIRONMENT: ${{ inputs.environment }}
+      SUITE: ${{ inputs.suite }}
+      SPEC: ${{ inputs.spec }}
+      GREP: ${{ inputs.grep }}
+      PROJECT: ${{ inputs.project }}
+      INPUT_ORDER_COUNT: ${{ inputs.order_count }}
+      INPUT_ORDER_NUMBER: ${{ inputs.order_number }}
+
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+          cache: npm
+
+      - name: Install dependencies
+        run: npm ci
+
+      - name: Write environment file
+        env:
+          ENV_FILE: ${{ secrets.ENV_FILE }}
+        run: |
+          target="environments/$PROJECTNAME/.env.$ENVIRONMENT"
+          if [ -n "$ENV_FILE" ]; then
+            printf '%s\n' "$ENV_FILE" > "$target"
+          elif [ ! -f "$target" ]; then
+            echo "::error::Add the ENV_FILE secret to the '$ENVIRONMENT' environment (Settings > Environments)."
+            exit 1
+          fi
+
+      - name: Write registered user data
+        env:
+          USER_DATA_JSON: ${{ secrets.USER_DATA_JSON }}
+        run: |
+          target="data/$PROJECTNAME/$ENVIRONMENT/user.data.json"
+          if [ -n "$USER_DATA_JSON" ]; then
+            printf '%s\n' "$USER_DATA_JSON" > "$target"
+          elif [ ! -f "$target" ]; then
+            echo "::warning::No USER_DATA_JSON secret and no $target: registered-user specs will fail."
+          fi
+
+      - name: Install browsers
+        if: startsWith(inputs.suite, 'browser-') || (inputs.suite == 'custom' && inputs.project != 'API')
+        run: npx playwright install --with-deps chromium
+
+      - name: Run tests
+        run: |
+          set -euo pipefail
+          # Only set when given: the specs treat an empty value differently from an unset one.
+          if [ -n "$INPUT_ORDER_COUNT" ]; then export ORDER_COUNT="$INPUT_ORDER_COUNT"; fi
+          if [ -n "$INPUT_ORDER_NUMBER" ]; then export ORDER_NUMBER="$INPUT_ORDER_NUMBER"; fi
+          case "$SUITE" in
+            custom)
+              cmd=(npx playwright test)
+              if [ -n "$SPEC" ]; then cmd+=("$SPEC"); fi
+              cmd+=("--project=$PROJECT")
+              if [ -n "$GREP" ]; then cmd+=(--grep "$GREP"); fi
+              ;;
+            browser-guest) cmd=(npx playwright test --project=Desktop_Chrome --grep @guestuser) ;;
+            browser-registered) cmd=(npx playwright test --project=Desktop_Chrome --grep @registereduser) ;;
+            *) cmd=(npm run "test:$SUITE") ;;
+          esac
+          echo "Running: ${cmd[*]}"
+          "${cmd[@]}"
+
+      - name: Write job summary
+        if: always()
+        run: node .github/scripts/write-summary.mjs reports/results.json >> "$GITHUB_STEP_SUMMARY"
+
+      - name: Upload HTML report
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: playwright-report-${{ inputs.environment }}-${{ inputs.suite }}-${{ github.run_number }}
+          path: playwright-report/
+          retention-days: 14
+          if-no-files-found: ignore

@@ -2,6 +2,7 @@ node_modules/
 /test-results/
 /playwright-report/
 /blob-report/
+/reports/
 /playwright/.cache/
 /dist/
 coverage/
@@ -9,8 +10,17 @@ coverage/
 # Local tooling - kept on disk, not in the repository
 .agents/
 .claude/
-.github/
+.github/*
+# The CI workflow and its script are shared; other .github files stay local.
+!.github/workflows/
+!.github/scripts/
+.github/workflows/copilot-setup-steps.yml
 .playwright-mcp/
 .vscode/
 graphify/
 graphify-out/
+
+# Secrets and per-machine test output
+environments/**/.env.*
+!environments/**/.env.example
+.order-ledger/
