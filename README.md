@@ -38,6 +38,38 @@ npm run report                            # open the HTML report
 
 On `production` the tests stop before placing an order.
 
+## Running in GitHub Actions
+
+Workflow `.github/workflows/e2e-tests.yml`, started by hand: **Actions → E2E tests → Run workflow**.
+
+| Input        | Use                                                                                                                                                  |
+| ------------ | ---------------------------------------------------------------------------------------------------------------------------------------------------- |
+| Environment  | `staging` or `development` (production is not offered: the specs place real orders)                                                                  |
+| Suite        | an `npm run test:<suite>` script (`api`, `cancel`, `fulfillment`, `refund`, …), `browser-guest` / `browser-registered` (Desktop_Chrome), or `custom` |
+| Spec         | `custom`: a spec file or folder, e.g. `tests/api/GuestUserFulfillmentApi.spec.ts` or `tests/api`                                                     |
+| Grep         | `custom`: a tag or title, e.g. `@partialcancel`                                                                                                      |
+| Project      | `custom`: `API` or `Desktop_Chrome`                                                                                                                  |
+| Order count  | `bulkorder`: sets `ORDER_COUNT`                                                                                                                      |
+| Order number | `ordersync`: sets `ORDER_NUMBER` (required in CI: a CI run has no order ledger from earlier runs)                                                    |
+
+Results:
+
+- The run page shows a summary: totals, each test's result, the order numbers placed and the first line of each failure.
+- The full HTML report is the `playwright-report-<env>-<suite>-<run>` artifact (kept 14 days): download, unzip, open `index.html`.
+
+One-time setup, per environment (**Settings → Environments → `staging` / `development`**):
+
+- `ENV_FILE` secret: the whole contents of `environments/popsockets/.env.<env>`.
+- `USER_DATA_JSON` secret: the contents of `data/popsockets/<env>/user.data.json` (see `data/popsockets/user.data.example.json`).
+
+The workflow writes both files before the tests run.
+
+CI behaviour (`CI=true`):
+
+- Runs for the same environment are queued, never parallel: they would clash on the SFCC order job and on the registered account's basket.
+- The `API` project has no retries (a retry places a second order) and no traces (they would carry request headers such as the OMS token).
+- The job stops after 90 minutes.
+
 ## Structure
 
 ```

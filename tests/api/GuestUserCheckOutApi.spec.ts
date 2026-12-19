@@ -19,7 +19,7 @@ test.describe('Guest User - Checkout API - Order Confirmation Page', () => {
       );
       const guestEmail = testObject.userObject.email;
 
-      await storefrontApiFlow.startGuestSession();
+      await storefrontApiFlow.startGuestSession(); 
       await storefrontApiFlow.addProductToCart(product);
 
       await storefrontApiFlow.beginCheckout();
